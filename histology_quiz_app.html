@@ -928,6 +928,11 @@
             const viewport = document.getElementById('viewport');
             viewport.classList.toggle('pointing-mode', modeNum === 3);
 
+            const fileNameEl = document.getElementById('slideFileName');
+            if (fileNameEl) {
+                fileNameEl.style.display = (modeNum === 2) ? 'none' : 'block';
+            }
+
             clearMarkers();
             renderModeUI();
         }
@@ -969,7 +974,9 @@
             document.getElementById('badgeSystem').innerText = slide.system_ua;
             document.getElementById('badgeStain').innerText = slide.stain;
             document.getElementById('badgeSource').innerText = slide.source_label;
-            document.getElementById('slideFileName').innerText = slide.file.split('/').pop();
+            const fileNameEl = document.getElementById('slideFileName');
+            fileNameEl.innerText = slide.file.split('/').pop();
+            fileNameEl.style.display = (currentMode === 2) ? 'none' : 'block';
 
             resetZoom();
             clearMarkers();
