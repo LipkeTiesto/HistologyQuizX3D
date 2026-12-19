@@ -2,7 +2,7 @@
 const SLIDES_DB = [
   {
     "id": "g_stomach_fundus",
-    "name_ua": "Дно шлунку (власні залози)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Fundus ventriculi / Glandulae gastricae propriae",
     "name_en": "Fundus of the stomach (proper gastric glands)",
     "source": "grabovyi",
@@ -12,13 +12,15 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
+      "дно шлунку",
       "дно шлунка",
       "шлунок",
       "власні залози шлунка",
       "фундальні залози",
       "парієтальні клітини",
       "stomach",
-      "gastric fundus"
+      "gastric fundus",
+      "дно шлунку (власні залози)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Парієтальна (обкладочна) клітина",
@@ -67,7 +69,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_stomach_fundus_hp",
-    "name_ua": "Дно шлунку (парієтальні та головні клітини)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Fundus ventriculi (cellulae parietales et principales)",
     "name_en": "Stomach fundus (parietal and chief cells, high power)",
     "source": "savosko",
@@ -77,11 +79,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
+      "дно шлунку",
       "дно шлунка",
       "шлунок савосько",
       "дно шдунка",
       "головні клітини",
-      "парієтальні клітини"
+      "парієтальні клітини",
+      "дно шлунку (парієтальні та головні клітини)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Головна клітина (пепсиноген-продукуюча)",
@@ -114,7 +118,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_duodenum",
-    "name_ua": "Дванадцятипала кишка (залози Бруннера)",
+    "name_ua": "Дванадцятипала кишка",
     "name_lat": "Duodenum (glandulae duodenales)",
     "name_en": "Duodenum (Brunner's submucosal glands)",
     "source": "savosko",
@@ -128,7 +132,8 @@ const SLIDES_DB = [
       "дуоденум",
       "бруннерові залози",
       "duodenum",
-      "brunner glands"
+      "brunner glands",
+      "дванадцятипала кишка (залози бруннера)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дуоденальні залози Бруннера у підслизовій основі",
@@ -161,7 +166,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_cerebellum",
-    "name_ua": "Кора мозочка (клітини Пуркіньє)",
+    "name_ua": "Кора мозочка",
     "name_lat": "Cortex cerebelli",
     "name_en": "Cerebellar cortex (Purkinje cells)",
     "source": "grabovyi",
@@ -177,7 +182,8 @@ const SLIDES_DB = [
       "клітини пуркіньє",
       "молекулярний шар",
       "зернистий шар",
-      "cerebellum"
+      "cerebellum",
+      "кора мозочка (клітини пуркіньє)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клітина Пуркіньє (гангліонарний шар)",
@@ -231,7 +237,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_cerebrum",
-    "name_ua": "Кора великих півкуль головного мозку",
+    "name_ua": "Кора великих півкуль",
     "name_lat": "Cortex cerebri",
     "name_en": "Cerebral cortex (pyramidal cells of Betz)",
     "source": "grabovyi",
@@ -247,7 +253,8 @@ const SLIDES_DB = [
       "клітини беца",
       "неокортекс",
       "cerebrum",
-      "cerebral cortex"
+      "cerebral cortex",
+      "кора великих півкуль головного мозку"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Велика пірамідна клітина Беца (V шар)",
@@ -296,13 +303,13 @@ const SLIDES_DB = [
   },
   {
     "id": "s_astrocyte",
-    "name_ua": "Астроцитарна глія головного мозку",
+    "name_ua": "Астроцити",
     "name_lat": "Astrocyti (neuroglia)",
     "name_en": "Astrocytes (fibrous / protoplasmic)",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_astrocyte.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом / золотом за Кахалем",
+    "stain": "Імпрегнація сріблом / золотом за Кахалем",
     "system": "nervous",
     "system_ua": "Нервова система",
     "synonyms": [
@@ -312,7 +319,8 @@ const SLIDES_DB = [
       "нейроглія",
       "гемба",
       "гематоенцефалічний бар'єр",
-      "astrocyte"
+      "astrocyte",
+      "астроцитарна глія головного мозку"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тіло астроцита із зірчастими відростками",
@@ -356,7 +364,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hyaline_cartilage",
-    "name_ua": "Гіаліновий хрящ ребра",
+    "name_ua": "Гіаліновий хрящ",
     "name_lat": "Cartilago hyalina",
     "name_en": "Hyaline cartilage (rib)",
     "source": "grabovyi",
@@ -371,7 +379,8 @@ const SLIDES_DB = [
       "хондроцити",
       "ізогенні групи",
       "перихондрій",
-      "hyaline cartilage"
+      "hyaline cartilage",
+      "гіаліновий хрящ ребра"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ізогенна група хондроцитів у лакунах",
@@ -425,7 +434,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_elastic_cartilage",
-    "name_ua": "Еластичний хрящ вушної раковини",
+    "name_ua": "Еластичний хрящ",
     "name_lat": "Cartilago elastica",
     "name_en": "Elastic cartilage (auricle / epiglottis)",
     "source": "grabovyi",
@@ -440,7 +449,8 @@ const SLIDES_DB = [
       "хрящ надгортанника",
       "орсеїн",
       "еластичні волокна",
-      "elastic cartilage"
+      "elastic cartilage",
+      "еластичний хрящ вушної раковини"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Сітка темних еластичних волокон у матриксі",
@@ -473,7 +483,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_fibrocartilage",
-    "name_ua": "Волокнистий хрящ міжхребцевого диска",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Cartilago fibrosa",
     "name_en": "Fibrocartilage (intervertebral disc)",
     "source": "savosko",
@@ -487,7 +497,8 @@ const SLIDES_DB = [
       "міжхребцевий диск",
       "колагеновий хрящ",
       "фіброзний хрящ",
-      "fibrocartilage"
+      "fibrocartilage",
+      "волокнистий хрящ міжхребцевого диска"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельний пучок колагенових волокон I типу",
@@ -520,7 +531,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_compact_bone",
-    "name_ua": "Пластинчаста кісткова тканина (остеон діафіза)",
+    "name_ua": "Пластинчаста кісткова тканина",
     "name_lat": "Textus osseus lamellaris (osteonum)",
     "name_en": "Compact lamellar bone (Haversian system / Osteon)",
     "source": "grabovyi",
@@ -530,6 +541,7 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні та скелетні тканини",
     "synonyms": [
+      "пластинчаста кісткова тканина",
       "остеон",
       "кістка",
       "гаверсів канал",
@@ -537,7 +549,8 @@ const SLIDES_DB = [
       "пластинчаста кістка",
       "шморль",
       "compact bone",
-      "osteon"
+      "osteon",
+      "пластинчаста кісткова тканина (остеон діафіза)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральний канал Гаверса всередині остеона",
@@ -596,7 +609,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_skeletal_muscle",
-    "name_ua": "Скелетна поперечно-посмугована м'язова тканина",
+    "name_ua": "Скелетна м'язова тканина",
     "name_lat": "Textus muscularis striatus skeletalis",
     "name_en": "Skeletal striated muscle (muscle fibers)",
     "source": "grabovyi",
@@ -606,11 +619,13 @@ const SLIDES_DB = [
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
+      "скелетна м'язова тканина",
       "скелетний м'яз",
       "м'язове волокно",
       "поперечнопосмугований м'яз",
       "саркомер",
-      "skeletal muscle"
+      "skeletal muscle",
+      "скелетна поперечно-посмугована м'язова тканина"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Периферичне ядро під сарколемою м'язового волокна",
@@ -659,7 +674,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_cardiac_muscle",
-    "name_ua": "Серцева м'язова тканина (міокард)",
+    "name_ua": "Серцева м'язова тканина",
     "name_lat": "Textus muscularis striatus cardiacus (myocardium)",
     "name_en": "Cardiac striated muscle (intercalated discs)",
     "source": "grabovyi",
@@ -669,12 +684,14 @@ const SLIDES_DB = [
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
+      "серцева м'язова тканина",
       "серцевий м'яз",
       "міокард",
       "кардіоміоцити",
       "вставний диск",
       "вставні диски",
-      "cardiac muscle"
+      "cardiac muscle",
+      "серцева м'язова тканина (міокард)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Вставний диск між сусідніми кардіоміоцитами",
@@ -733,7 +750,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_blood_smear",
-    "name_ua": "Мазок периферійної крові людини",
+    "name_ua": "Мазо периферійної крові людин",
     "name_lat": "Sanguis humanus (fusus)",
     "name_en": "Human peripheral blood smear (erythrocytes, leukocytes)",
     "source": "grabovyi",
@@ -743,13 +760,15 @@ const SLIDES_DB = [
     "system": "hematology",
     "system_ua": "Кров та імунні органи",
     "synonyms": [
+      "мазо периферійної крові людин",
       "мазок крові",
       "кров людини",
       "еритроцити",
       "лейкоцити",
       "нейтрофіл",
       "лімфоцит",
-      "blood smear"
+      "blood smear",
+      "мазок периферійної крові людини"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Сегментоядерний нейтрофіл",
@@ -818,7 +837,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_thymus",
-    "name_ua": "Тимус (вилочкова залоза)",
+    "name_ua": "Тимус",
     "name_lat": "Thymus",
     "name_en": "Thymus (Hassall's corpuscles / lobules)",
     "source": "grabovyi",
@@ -834,7 +853,8 @@ const SLIDES_DB = [
       "кіркова речовина тимуса",
       "мозкова речовина тимуса",
       "thymus",
-      "hassall"
+      "hassall",
+      "тимус (вилочкова залоза)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тільце Гассаля у мозковій речовині часточки",
@@ -878,7 +898,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_spleen",
-    "name_ua": "Селезінка (біла та червона пульпа)",
+    "name_ua": "Селезінка",
     "name_lat": "Splen (lien)",
     "name_en": "Spleen (white pulp, central arteriole, red pulp)",
     "source": "grabovyi",
@@ -893,7 +913,8 @@ const SLIDES_DB = [
       "червона пульпа",
       "центральна артерія",
       "pals",
-      "spleen"
+      "spleen",
+      "селезінка (біла та червона пульпа)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральна артерія білої пульпи",
@@ -932,21 +953,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_aorta",
-    "name_ua": "Аорта (артерія еластичного типу)",
+    "name_ua": "Артерія еластичного типу (Аорта)",
     "name_lat": "Aorta (arteria elastotypica)",
     "name_en": "Aorta (elastic artery)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_aorta.jpg",
-    "stain": "Орсеїн або резоцин-фуксин",
+    "stain": "Орсеїн (або резоцин-фуксин)",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "артерія еластичного типу (аорта)",
       "аорта",
       "артерія еластичного типу",
       "еластичні мембрани",
       "tunica media",
-      "aorta"
+      "aorta",
+      "аорта (артерія еластичного типу)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Середня оболонка (tunica media) з фенестрованими мембранами",
@@ -979,7 +1002,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_thick_skin",
-    "name_ua": "Шкіра пальця людини (товста шкіра)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Cutis glabra (palma manus)",
     "name_en": "Thick skin (palmar epidermis, stratum lucidum)",
     "source": "grabovyi",
@@ -995,7 +1018,8 @@ const SLIDES_DB = [
       "блискучий шар",
       "кератиноцити",
       "дерма",
-      "thick skin"
+      "thick skin",
+      "шкіра пальця людини (товста шкіра)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Блискучий шар (stratum lucidum) епідермісу",
@@ -1028,7 +1052,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lip",
-    "name_ua": "Губа дитини (три зони)",
+    "name_ua": "Губа дитини",
     "name_lat": "Labium oris",
     "name_en": "Lip of a child (cutaneous, intermediate, and mucous zones)",
     "source": "grabovyi",
@@ -1043,7 +1067,8 @@ const SLIDES_DB = [
       "червона облямівка",
       "слизова зона губи",
       "m. orbicularis oris",
-      "lip"
+      "lip",
+      "губа дитини (три зони)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Круговий м'яз рота (m. orbicularis oris) у центрі губи",
@@ -1076,7 +1101,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tooth_development",
-    "name_ua": "Розвиток зуба (гістогенез емалі та дентину)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Odontogenesis (organum epitheliale)",
     "name_en": "Tooth development (ameloblasts, odontoblasts, pulp)",
     "source": "savosko",
@@ -1093,7 +1118,8 @@ const SLIDES_DB = [
       "одонтобласти",
       "пульпа зуба",
       "tooth development",
-      "odontogenesis"
+      "odontogenesis",
+      "розвиток зуба (гістогенез емалі та дентину)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Шар амелобластів внутрішнього емалевого епітелію",
@@ -1126,7 +1152,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kidney_cortex",
-    "name_ua": "Нирка (кіркова речовина, ниркове тільце)",
+    "name_ua": "Нирка",
     "name_lat": "Ren (cortex renalis)",
     "name_en": "Kidney cortex (renal corpuscle of Malpighi)",
     "source": "grabovyi",
@@ -1143,7 +1169,8 @@ const SLIDES_DB = [
       "нефрон",
       "подоцити",
       "клубочок",
-      "kidney"
+      "kidney",
+      "нирка (кіркова речовина, ниркове тільце)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Судинний клубочок (гломерула) ниркового тільця",
@@ -1197,7 +1224,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_thyroid",
-    "name_ua": "Щитоподібна залоза (фолікули з колоїдом)",
+    "name_ua": "Щитоподібна залоза",
     "name_lat": "Glandula thyroidea",
     "name_en": "Thyroid gland (follicles and colloid)",
     "source": "grabovyi",
@@ -1213,7 +1240,8 @@ const SLIDES_DB = [
       "колоїд",
       "тиреоглобулін",
       "с-клітини",
-      "thyroid"
+      "thyroid",
+      "щитоподібна залоза (фолікули з колоїдом)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Рожевий гомогенний колоїд всередині фолікула",
@@ -1267,7 +1295,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_testis",
-    "name_ua": "Яєчко (звивистий сім'яний каналець)",
+    "name_ua": "Яєчко",
     "name_lat": "Testis (tubulus seminiferus contortus)",
     "name_en": "Testis (seminiferous tubules, Leydig cells)",
     "source": "savosko",
@@ -1283,7 +1311,8 @@ const SLIDES_DB = [
       "клітини лейдіга",
       "клітини сертолі",
       "сперматогенез",
-      "testis"
+      "testis",
+      "яєчко (звивистий сім'яний каналець)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Інтерстиційні ендокриноцити Лейдіга між канальцями",
@@ -1332,7 +1361,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tertiary_follicle",
-    "name_ua": "Яєчник (третинний Граафів фолікул)",
+    "name_ua": "Третинний фолікул яєчника",
     "name_lat": "Ovarium (folliculus ovaricus tertius)",
     "name_en": "Ovary (mature Graafian follicle)",
     "source": "savosko",
@@ -1342,13 +1371,15 @@ const SLIDES_DB = [
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
+      "третинний фолікул яєчника",
       "яєчник",
       "граафів фолікул",
       "третинний фолікул",
       "яйценосний горбок",
       "ооцит",
       "фолікул яєчника",
-      "ovary"
+      "ovary",
+      "яєчник (третинний граафів фолікул)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит I порядку всередині яйценосного горбка",
@@ -1387,7 +1418,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_izolovani_nervovi_volokna_20",
-    "name_ua": "Ізольовані нервові волокна (х20)",
+    "name_ua": "Мієлінове нервове волокно",
     "name_lat": "Neurofibrae myelinisatae",
     "name_en": "Myelinated nerve fibers",
     "source": "grabovyi",
@@ -1397,11 +1428,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "мієлінове нервове волокно",
       "ізольовані нервові волокна",
       "мієлінові та безмієлінові нервові волокна",
       "neurofibrae myelinisatae",
       "myelinated nerve fibers",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ізольовані нервові волокна (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Вузловий перехват Ранв'є (звуження мієлінової оболонки)",
@@ -1456,7 +1489,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_izolovani_nervovi_volokna_40",
-    "name_ua": "Ізольовані нервові волокна (х40)",
+    "name_ua": "Мієлінове нервове волокно",
     "name_lat": "Neurofibrae myelinisatae",
     "name_en": "Myelinated nerve fibers",
     "source": "grabovyi",
@@ -1466,11 +1499,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "мієлінове нервове волокно",
       "ізольовані нервові волокна",
       "мієлінові та безмієлінові нервові волокна",
       "neurofibrae myelinisatae",
       "myelinated nerve fibers",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ізольовані нервові волокна (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Вузловий перехват Ранв'є (звуження мієлінової оболонки)",
@@ -1525,7 +1560,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_aksialnyy_rozriz_zavytky_vnutrishnoho_vukha_4",
-    "name_ua": "Аксіальний розріз завитки внутрішнього вуха (х4)",
+    "name_ua": "Завитка внутрішнього вуха",
     "name_lat": "Organum spirale (Corti)",
     "name_en": "Spiral organ of Corti (inner ear)",
     "source": "grabovyi",
@@ -1535,11 +1570,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "завитка внутрішнього вуха",
       "аксіальний розріз завитки внутрішнього вуха",
       "спіральний орган кортія (завитка внутрішнього вуха)",
       "organum spirale (corti)",
       "spiral organ of corti (inner ear)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "аксіальний розріз завитки внутрішнього вуха (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Внутрішні та зовнішні волоскові сенсорні клітини",
@@ -1594,7 +1631,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_arteriya_m_yazovoho_typua_20",
-    "name_ua": "Артерія м язового типуa (х20)",
+    "name_ua": "Артерія м'язового типу",
     "name_lat": "Arteria et vena myotypica",
     "name_en": "Muscular artery and vein",
     "source": "grabovyi",
@@ -1604,11 +1641,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "артерія м'язового типу",
       "артерія м язового типуa",
       "артерія та вена м'язового типу",
       "arteria et vena myotypica",
       "muscular artery and vein",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "артерія м язового типуa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Циркулярний шар гладких міоцитів середньої оболонки (tunica media)",
@@ -1663,21 +1702,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_astrotsyty_velykykh_pivkul_holovnoho_mozku_40",
-    "name_ua": "Астроцити великих півкуль головного мозку (х40)",
+    "name_ua": "Астроцити",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_astrotsyty_velykykh_pivkul_holovnoho_mozku_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація сріблом / золотом за Кахалем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "астроцити",
       "астроцити великих півкуль головного мозку",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "астроцити великих півкуль головного мозку (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -1732,21 +1773,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_astrotsyty_velykykh_pivkul_holovnoho_mozkua_40",
-    "name_ua": "Астроцити великих півкуль головного мозкуA (х40)",
+    "name_ua": "Астроцити",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_astrotsyty_velykykh_pivkul_holovnoho_mozkua_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація сріблом / золотом за Кахалем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "астроцити",
       "астроцити великих півкуль головного мозкуa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "астроцити великих півкуль головного мозкуa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -1801,21 +1844,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_bila_zhyrova_tkanyna_a_20",
-    "name_ua": "Біла жирова тканина A (х20)",
+    "name_ua": "Біла жирова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_bila_zhyrova_tkanyna_a_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Судан III (з дозабарвленням гематоксиліном)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "біла жирова тканина",
       "біла жирова тканина a",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "біла жирова тканина a (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -1870,7 +1915,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vehetatyvnyy_hanhliy_10",
-    "name_ua": "Вегетативний ганглій (х10)",
+    "name_ua": "Вегетативний ганглій",
     "name_lat": "Ganglion autonomicum",
     "name_en": "Autonomic vegetative ganglion",
     "source": "grabovyi",
@@ -1884,7 +1929,8 @@ const SLIDES_DB = [
       "вегетативний (автономний) нервовий ганглій",
       "ganglion autonomicum",
       "autonomic vegetative ganglion",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "вегетативний ганглій (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Мультиполярні нейрони з ексцентрично розташованими ядрами",
@@ -1939,7 +1985,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vena_m_yazovoho_typu_20",
-    "name_ua": "Вена м язового типу (х20)",
+    "name_ua": "Вена м'язового типу",
     "name_lat": "Arteria et vena myotypica",
     "name_en": "Muscular artery and vein",
     "source": "grabovyi",
@@ -1949,11 +1995,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "вена м'язового типу",
       "вена м язового типу",
       "артерія та вена м'язового типу",
       "arteria et vena myotypica",
       "muscular artery and vein",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "вена м язового типу (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Циркулярний шар гладких міоцитів середньої оболонки (tunica media)",
@@ -2008,7 +2056,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vena_m_yazovoho_typu_a_20",
-    "name_ua": "Вена м язового типу a (х20)",
+    "name_ua": "Вена м'язового типу",
     "name_lat": "Arteria et vena myotypica",
     "name_en": "Muscular artery and vein",
     "source": "grabovyi",
@@ -2018,11 +2066,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "вена м'язового типу",
       "вена м язового типу a",
       "артерія та вена м'язового типу",
       "arteria et vena myotypica",
       "muscular artery and vein",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "вена м язового типу a (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Циркулярний шар гладких міоцитів середньої оболонки (tunica media)",
@@ -2077,13 +2127,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenu_20",
-    "name_ua": "Включення глікогену (х20)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenu_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2091,7 +2141,8 @@ const SLIDES_DB = [
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогену (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2146,13 +2197,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenu_40",
-    "name_ua": "Включення глікогену (х40)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenu_40.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2160,7 +2211,8 @@ const SLIDES_DB = [
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогену (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2215,21 +2267,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenua_20",
-    "name_ua": "Включення глікогенуA (х20)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenua_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "включення глікогену",
       "включення глікогенуa",
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогенуa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2284,21 +2338,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenub_20",
-    "name_ua": "Включення глікогенуB (х20)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenub_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "включення глікогену",
       "включення глікогенуb",
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогенуb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2353,21 +2409,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenuc_20",
-    "name_ua": "Включення глікогенуC (х20)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenuc_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "включення глікогену",
       "включення глікогенуc",
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогенуc (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2422,21 +2480,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_vklyuchennya_hlikohenue_20",
-    "name_ua": "Включення глікогенуE (х20)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenue_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "включення глікогену",
       "включення глікогенуe",
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "включення глікогенуe (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -2491,7 +2551,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_voloknystyy_khryashch_20",
-    "name_ua": "Волокнистий хрящ (х20)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2505,7 +2565,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "волокнистий хрящ (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2560,7 +2621,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_voloknystyy_khryashch_a_20",
-    "name_ua": "Волокнистий хрящ A (х20)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2570,11 +2631,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "волокнистий хрящ",
       "волокнистий хрящ a",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "волокнистий хрящ a (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2629,7 +2692,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskab_20",
-    "name_ua": "Волокнистий хрящ міжхребцевого дискаB (х20)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2639,11 +2702,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "волокнистий хрящ",
       "волокнистий хрящ міжхребцевого дискаb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "волокнистий хрящ міжхребцевого дискаb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2698,7 +2763,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskac_20",
-    "name_ua": "Волокнистий хрящ міжхребцевого дискаC (х20)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2708,11 +2773,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "волокнистий хрящ",
       "волокнистий хрящ міжхребцевого дискаc",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "волокнистий хрящ міжхребцевого дискаc (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2767,7 +2834,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskad_20",
-    "name_ua": "Волокнистий хрящ міжхребцевого дискаD (х20)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2777,11 +2844,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "волокнистий хрящ",
       "волокнистий хрящ міжхребцевого дискаd",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "волокнистий хрящ міжхребцевого дискаd (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2836,7 +2905,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hrudna_zaloza_4",
-    "name_ua": "Грудна залоза (х4)",
+    "name_ua": "Молочна залоза",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2846,11 +2915,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "молочна залоза",
       "грудна залоза",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "грудна залоза (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2905,7 +2976,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_huba_dytynya_4",
-    "name_ua": "Губа дитиниa (х4)",
+    "name_ua": "Губа дитини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2915,11 +2986,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "губа дитини",
       "губа дитиниa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "губа дитиниa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -2974,7 +3047,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_huba_dytynyb_4",
-    "name_ua": "Губа дитиниb (х4)",
+    "name_ua": "Губа дитини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -2984,11 +3057,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "губа дитини",
       "губа дитиниb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "губа дитиниb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -3043,7 +3118,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hialinovyy_khryashch_rebra_20",
-    "name_ua": "Гіаліновий хрящ ребра (х20)",
+    "name_ua": "Гіаліновий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3053,11 +3128,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "гіаліновий хрящ",
       "гіаліновий хрящ ребра",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гіаліновий хрящ ребра (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -3112,7 +3189,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hialinovyy_khryashch_rebraa_10",
-    "name_ua": "Гіаліновий хрящ ребраA (х10)",
+    "name_ua": "Гіаліновий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3122,11 +3199,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "гіаліновий хрящ",
       "гіаліновий хрящ ребраa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гіаліновий хрящ ребраa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -3181,7 +3260,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hialinovyy_khryashch_rebraa_20",
-    "name_ua": "Гіаліновий хрящ ребраA (х20)",
+    "name_ua": "Гіаліновий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3191,11 +3270,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "гіаліновий хрящ",
       "гіаліновий хрящ ребраa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гіаліновий хрящ ребраa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -3250,7 +3331,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hipofiz_10",
-    "name_ua": "Гіпофіз (х10)",
+    "name_ua": "Гіпофіз",
     "name_lat": "Hypophysis (Glandula pituitaria)",
     "name_en": "Pituitary gland (hypophysis)",
     "source": "grabovyi",
@@ -3264,7 +3345,8 @@ const SLIDES_DB = [
       "гіпофіз (аденогіпофіз та нейрогіпофіз)",
       "hypophysis (glandula pituitaria)",
       "pituitary gland (hypophysis)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гіпофіз (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тяжі хромофільних клітин у передній частці",
@@ -3319,7 +3401,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hipofiz_4",
-    "name_ua": "Гіпофіз (х4)",
+    "name_ua": "Гіпофіз",
     "name_lat": "Hypophysis (Glandula pituitaria)",
     "name_en": "Pituitary gland (hypophysis)",
     "source": "grabovyi",
@@ -3333,7 +3415,8 @@ const SLIDES_DB = [
       "гіпофіз (аденогіпофіз та нейрогіпофіз)",
       "hypophysis (glandula pituitaria)",
       "pituitary gland (hypophysis)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гіпофіз (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тяжі хромофільних клітин у передній частці",
@@ -3388,7 +3471,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_histohenez_tkanyn_zuba_4",
-    "name_ua": "Гістогенез тканин зуба (х4)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -3398,11 +3481,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "розвиток зуба",
       "гістогенез тканин зуба",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гістогенез тканин зуба (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -3457,7 +3542,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_histohenez_tkanyn_zubaa_4",
-    "name_ua": "Гістогенез тканин зубаa (х4)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -3467,11 +3552,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "розвиток зуба",
       "гістогенез тканин зубаa",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гістогенез тканин зубаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -3526,7 +3613,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_histohenez_tkanyn_zubab_4",
-    "name_ua": "Гістогенез тканин зубаb (х4)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -3536,11 +3623,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "розвиток зуба",
       "гістогенез тканин зубаb",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "гістогенез тканин зубаb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -3595,7 +3684,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_10",
-    "name_ua": "Дегенерація клітин сальної залози шкіри (х10)",
+    "name_ua": "Сальна залоза шкіри",
     "name_lat": "Degeneratio holocrina cellularum glandulae sebaceae",
     "name_en": "Holocrine degeneration in sebaceous gland",
     "source": "grabovyi",
@@ -3605,11 +3694,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "сальна залоза шкіри",
       "дегенерація клітин сальної залози шкіри",
       "голокринова дегенерація клітин сальної залози",
       "degeneratio holocrina cellularum glandulae sebaceae",
       "holocrine degeneration in sebaceous gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "дегенерація клітин сальної залози шкіри (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клітини з пікнотичними зморщеними ядрами в центрі залози",
@@ -3664,7 +3755,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_20",
-    "name_ua": "Дегенерація клітин сальної залози шкіри (х20)",
+    "name_ua": "Сальна залоза шкіри",
     "name_lat": "Degeneratio holocrina cellularum glandulae sebaceae",
     "name_en": "Holocrine degeneration in sebaceous gland",
     "source": "grabovyi",
@@ -3674,11 +3765,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "сальна залоза шкіри",
       "дегенерація клітин сальної залози шкіри",
       "голокринова дегенерація клітин сальної залози",
       "degeneratio holocrina cellularum glandulae sebaceae",
       "holocrine degeneration in sebaceous gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "дегенерація клітин сальної залози шкіри (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клітини з пікнотичними зморщеними ядрами в центрі залози",
@@ -3733,7 +3826,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_a_20",
-    "name_ua": "Дегенерація клітин сальної залози шкіри A (х20)",
+    "name_ua": "Сальна залоза шкіри",
     "name_lat": "Degeneratio holocrina cellularum glandulae sebaceae",
     "name_en": "Holocrine degeneration in sebaceous gland",
     "source": "grabovyi",
@@ -3743,11 +3836,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "сальна залоза шкіри",
       "дегенерація клітин сальної залози шкіри a",
       "голокринова дегенерація клітин сальної залози",
       "degeneratio holocrina cellularum glandulae sebaceae",
       "holocrine degeneration in sebaceous gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "дегенерація клітин сальної залози шкіри a (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клітини з пікнотичними зморщеними ядрами в центрі залози",
@@ -3802,7 +3897,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_dno_shlunku_10a",
-    "name_ua": "Дно шлунку-10a",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3812,6 +3907,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шлунку-10a",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -3871,7 +3967,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_dno_shlunku_4",
-    "name_ua": "Дно шлунку (х4)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3885,7 +3981,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "дно шлунку (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -3940,7 +4037,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_dno_shlunku_4a",
-    "name_ua": "Дно шлунку-4a",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -3950,6 +4047,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шлунку-4a",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -4009,13 +4107,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_elastychnyy_khryashch_20",
-    "name_ua": "Еластичний хрящ (х20)",
+    "name_ua": "Еластичний хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_elastychnyy_khryashch_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Орсеїн",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4023,7 +4121,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "еластичний хрящ (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4078,21 +4177,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_elastychnyy_khryashch_a_40",
-    "name_ua": "Еластичний хрящ a (х40)",
+    "name_ua": "Еластичний хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_elastychnyy_khryashch_a_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Орсеїн",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "еластичний хрящ",
       "еластичний хрящ a",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "еластичний хрящ a (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4147,21 +4248,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlya_40",
-    "name_ua": "Жирові включення в клітинах печінки аксолотля (х40)",
+    "name_ua": "Жирові включення",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlya_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "жирові включення",
       "жирові включення в клітинах печінки аксолотля",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "жирові включення в клітинах печінки аксолотля (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4216,21 +4319,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlyaa_40",
-    "name_ua": "Жирові включення в клітинах печінки аксолотляA (х40)",
+    "name_ua": "Жирові включення",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlyaa_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "жирові включення",
       "жирові включення в клітинах печінки аксолотляa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "жирові включення в клітинах печінки аксолотляa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4285,7 +4390,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zahalna_morfolohiya_klityny_40x",
-    "name_ua": "Загальна морфологія клітини 40x",
+    "name_ua": "Загальна морфологія клітини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -4295,6 +4400,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "загальна морфологія клітини",
       "загальна морфологія клітини 40x",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -4354,7 +4460,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zadnya_stinka_oka_10",
-    "name_ua": "Задня стінка ока (х10)",
+    "name_ua": "Задня стінка ока (сітківка)",
     "name_lat": "Retina et choroidea oculi",
     "name_en": "Posterior wall of the eye: retina and choroid",
     "source": "grabovyi",
@@ -4364,11 +4470,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "задня стінка ока (сітківка)",
       "задня стінка ока",
       "задня стінка ока: сітківка та судинна оболонка",
       "retina et choroidea oculi",
       "posterior wall of the eye: retina and choroid",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "задня стінка ока (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Шар паличок та колбочок фоторецепторів",
@@ -4423,7 +4531,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zadnya_stinka_oka_20",
-    "name_ua": "Задня стінка ока (х20)",
+    "name_ua": "Задня стінка ока (сітківка)",
     "name_lat": "Retina et choroidea oculi",
     "name_en": "Posterior wall of the eye: retina and choroid",
     "source": "grabovyi",
@@ -4433,11 +4541,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "задня стінка ока (сітківка)",
       "задня стінка ока",
       "задня стінка ока: сітківка та судинна оболонка",
       "retina et choroidea oculi",
       "posterior wall of the eye: retina and choroid",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "задня стінка ока (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Шар паличок та колбочок фоторецепторів",
@@ -4492,7 +4602,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zadnya_stinka_oka_40",
-    "name_ua": "Задня стінка ока (х40)",
+    "name_ua": "Задня стінка ока (сітківка)",
     "name_lat": "Retina et choroidea oculi",
     "name_en": "Posterior wall of the eye: retina and choroid",
     "source": "grabovyi",
@@ -4502,11 +4612,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "задня стінка ока (сітківка)",
       "задня стінка ока",
       "задня стінка ока: сітківка та судинна оболонка",
       "retina et choroidea oculi",
       "posterior wall of the eye: retina and choroid",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "задня стінка ока (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Шар паличок та колбочок фоторецепторів",
@@ -4561,7 +4673,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zadnya_stinka_okab_20",
-    "name_ua": "Задня стінка окаb (х20)",
+    "name_ua": "Задня стінка ока (сітківка)",
     "name_lat": "Retina et choroidea oculi",
     "name_en": "Posterior wall of the eye: retina and choroid",
     "source": "grabovyi",
@@ -4571,11 +4683,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "задня стінка ока (сітківка)",
       "задня стінка окаb",
       "задня стінка ока: сітківка та судинна оболонка",
       "retina et choroidea oculi",
       "posterior wall of the eye: retina and choroid",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "задня стінка окаb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Шар паличок та колбочок фоторецепторів",
@@ -4630,21 +4744,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kora_velykykh_pivkul_holovnoho_mozku_4",
-    "name_ua": "Кора великих півкуль головного мозку (х4)",
+    "name_ua": "Кора великих півкуль",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozku_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кора великих півкуль",
       "кора великих півкуль головного мозку",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кора великих півкуль головного мозку (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4699,21 +4815,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kora_velykykh_pivkul_holovnoho_mozkua_10",
-    "name_ua": "Кора великих півкуль головного мозкуa (х10)",
+    "name_ua": "Кора великих півкуль",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozkua_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кора великих півкуль",
       "кора великих півкуль головного мозкуa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кора великих півкуль головного мозкуa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4768,21 +4886,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kora_velykykh_pivkul_holovnoho_mozkua_4",
-    "name_ua": "Кора великих півкуль головного мозкуa (х4)",
+    "name_ua": "Кора великих півкуль",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozkua_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кора великих півкуль",
       "кора великих півкуль головного мозкуa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кора великих півкуль головного мозкуa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4837,13 +4957,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kora_mozochka_20",
-    "name_ua": "Кора мозочка (х20)",
+    "name_ua": "Кора мозочка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_mozochka_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4851,7 +4971,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кора мозочка (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4906,21 +5027,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kora_mozochkaa_10",
-    "name_ua": "Кора мозочкаa (х10)",
+    "name_ua": "Кора мозочка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_mozochkaa_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кора мозочка",
       "кора мозочкаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кора мозочкаa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -4975,16 +5098,17 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_amfibiyi_40x",
-    "name_ua": "Кров амфібії 40x",
+    "name_ua": "Кров амфібії",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_amfibiyi_40x.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров амфібії",
       "кров амфібії 40x",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -5044,21 +5168,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynya_40",
-    "name_ua": "Кров дорослої людиниA (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynya_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5113,21 +5239,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynyb_40",
-    "name_ua": "Кров дорослої людиниB (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynyb_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниb (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5182,21 +5310,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynyc_40",
-    "name_ua": "Кров дорослої людиниC (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynyc_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниc",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниc (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5251,21 +5381,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynyd_40",
-    "name_ua": "Кров дорослої людиниD (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynyd_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниd",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниd (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5320,21 +5452,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynye_40",
-    "name_ua": "Кров дорослої людиниe (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynye_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниe",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниe (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5389,21 +5523,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynyf_40",
-    "name_ua": "Кров дорослої людиниf (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynyf_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниf",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниf (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5458,21 +5594,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krov_dorosloyi_lyudynyg_40",
-    "name_ua": "Кров дорослої людиниg (х40)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_krov_dorosloyi_lyudynyg_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров дорослої людиниg",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кров дорослої людиниg (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -5527,7 +5665,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krovonosni_kapilyary_arterioly_10",
-    "name_ua": "Кровоносні капіляри, артеріоли (х10)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "grabovyi",
@@ -5537,11 +5675,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "кровоносні капіляри, артеріоли",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кровоносні капіляри, артеріоли (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -5596,7 +5736,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_krovonosni_kapilyary_arterioly_a_10",
-    "name_ua": "Кровоносні капіляри, артеріоли a (х10)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "grabovyi",
@@ -5606,11 +5746,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "кровоносні капіляри, артеріоли a",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "кровоносні капіляри, артеріоли a (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -5665,7 +5807,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lehenya_4",
-    "name_ua": "Легеня (х4)",
+    "name_ua": "Легеня",
     "name_lat": "Pulmo",
     "name_en": "Lung (alveoli and intrapulmonary bronchi)",
     "source": "grabovyi",
@@ -5679,7 +5821,8 @@ const SLIDES_DB = [
       "легеня (альвеоли та внутрішньолегеневі бронхи)",
       "pulmo",
       "lung (alveoli and intrapulmonary bronchi)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "легеня (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тонкостінні альвеоли респіраторного відділу",
@@ -5734,7 +5877,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lehenyaa_4",
-    "name_ua": "Легеняa (х4)",
+    "name_ua": "Легеня",
     "name_lat": "Pulmo",
     "name_en": "Lung (alveoli and intrapulmonary bronchi)",
     "source": "grabovyi",
@@ -5744,11 +5887,13 @@ const SLIDES_DB = [
     "system": "respiratory",
     "system_ua": "Дихальна система",
     "synonyms": [
+      "легеня",
       "легеняa",
       "легеня (альвеоли та внутрішньолегеневі бронхи)",
       "pulmo",
       "lung (alveoli and intrapulmonary bronchi)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "легеняa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тонкостінні альвеоли респіраторного відділу",
@@ -5803,7 +5948,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lehenyab_4",
-    "name_ua": "Легеняb (х4)",
+    "name_ua": "Легеня",
     "name_lat": "Pulmo",
     "name_en": "Lung (alveoli and intrapulmonary bronchi)",
     "source": "grabovyi",
@@ -5813,11 +5958,13 @@ const SLIDES_DB = [
     "system": "respiratory",
     "system_ua": "Дихальна система",
     "synonyms": [
+      "легеня",
       "легеняb",
       "легеня (альвеоли та внутрішньолегеневі бронхи)",
       "pulmo",
       "lung (alveoli and intrapulmonary bronchi)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "легеняb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тонкостінні альвеоли респіраторного відділу",
@@ -5872,7 +6019,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lehenyac_4",
-    "name_ua": "Легеняc (х4)",
+    "name_ua": "Легеня",
     "name_lat": "Pulmo",
     "name_en": "Lung (alveoli and intrapulmonary bronchi)",
     "source": "grabovyi",
@@ -5882,11 +6029,13 @@ const SLIDES_DB = [
     "system": "respiratory",
     "system_ua": "Дихальна система",
     "synonyms": [
+      "легеня",
       "легеняc",
       "легеня (альвеоли та внутрішньолегеневі бронхи)",
       "pulmo",
       "lung (alveoli and intrapulmonary bronchi)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "легеняc (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тонкостінні альвеоли респіраторного відділу",
@@ -5941,7 +6090,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lystopodibni_sosochky_yazyka_1_10",
-    "name_ua": "Листоподібні сосочки язика 1 (х10)",
+    "name_ua": "Листоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -5951,11 +6100,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "листоподібні сосочки язика",
       "листоподібні сосочки язика 1",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "листоподібні сосочки язика 1 (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -6010,7 +6161,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_lystopodibni_sosochky_yazyka_1_4",
-    "name_ua": "Листоподібні сосочки язика 1 (х4)",
+    "name_ua": "Листоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -6020,11 +6171,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "листоподібні сосочки язика",
       "листоподібні сосочки язика 1",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "листоподібні сосочки язика 1 (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -6079,7 +6232,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_limfatychnyy_vuzol_4",
-    "name_ua": "Лімфатичний вузол (х4)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "grabovyi",
@@ -6093,7 +6246,8 @@ const SLIDES_DB = [
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "лімфатичний вузол (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -6148,7 +6302,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_limfatychnyy_vuzola_4",
-    "name_ua": "Лімфатичний вузолa (х4)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "grabovyi",
@@ -6158,11 +6312,13 @@ const SLIDES_DB = [
     "system": "hematology",
     "system_ua": "Кров та органи імунітету",
     "synonyms": [
+      "лімфатичний вузол",
       "лімфатичний вузолa",
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "лімфатичний вузолa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -6217,7 +6373,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_limfatychnyy_vuzolb_4",
-    "name_ua": "Лімфатичний вузолb (х4)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "grabovyi",
@@ -6227,11 +6383,13 @@ const SLIDES_DB = [
     "system": "hematology",
     "system_ua": "Кров та органи імунітету",
     "synonyms": [
+      "лімфатичний вузол",
       "лімфатичний вузолb",
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "лімфатичний вузолb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -6286,7 +6444,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_matka_4",
-    "name_ua": "Матка (х4)",
+    "name_ua": "Матка",
     "name_lat": "Uterus et tuba uterina",
     "name_en": "Uterus and fallopian tube",
     "source": "grabovyi",
@@ -6300,7 +6458,8 @@ const SLIDES_DB = [
       "матка та маткова труба (ендометрій, міометрій)",
       "uterus et tuba uterina",
       "uterus and fallopian tube",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "матка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Слизова оболонка (ендометрій) з матковими залозами або міометрій",
@@ -6355,7 +6514,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_matkaa_4",
-    "name_ua": "Маткаa (х4)",
+    "name_ua": "Матка",
     "name_lat": "Uterus et tuba uterina",
     "name_en": "Uterus and fallopian tube",
     "source": "grabovyi",
@@ -6365,11 +6524,13 @@ const SLIDES_DB = [
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
+      "матка",
       "маткаa",
       "матка та маткова труба (ендометрій, міометрій)",
       "uterus et tuba uterina",
       "uterus and fallopian tube",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "маткаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Слизова оболонка (ендометрій) з матковими залозами або міометрій",
@@ -6424,7 +6585,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_matkova_truba_4",
-    "name_ua": "Маткова труба (х4)",
+    "name_ua": "Маткова труба",
     "name_lat": "Uterus et tuba uterina",
     "name_en": "Uterus and fallopian tube",
     "source": "grabovyi",
@@ -6438,7 +6599,8 @@ const SLIDES_DB = [
       "матка та маткова труба (ендометрій, міометрій)",
       "uterus et tuba uterina",
       "uterus and fallopian tube",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "маткова труба (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Слизова оболонка (ендометрій) з матковими залозами або міометрій",
@@ -6493,7 +6655,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_myhdalyk_4",
-    "name_ua": "Мигдалик (х4)",
+    "name_ua": "Піднебінний мигдалик",
     "name_lat": "Tonsilla palatina",
     "name_en": "Palatine tonsil (crypts and lymphoid follicles)",
     "source": "grabovyi",
@@ -6503,11 +6665,13 @@ const SLIDES_DB = [
     "system": "hematology",
     "system_ua": "Кров та органи імунітету",
     "synonyms": [
+      "піднебінний мигдалик",
       "мигдалик",
       "піднебінний мигдалик (крипти та лімфоїдні фолікули)",
       "tonsilla palatina",
       "palatine tonsil (crypts and lymphoid follicles)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мигдалик (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Глибока тонзилярна крипта з інфільтрованим лімфоцитами епітелієм",
@@ -6562,7 +6726,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mitoz_roslynnykh_klityn_20",
-    "name_ua": "Мітоз рослинних клітин (х20)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "grabovyi",
@@ -6572,11 +6736,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз рослинних клітин",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мітоз рослинних клітин (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -6631,7 +6797,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mitoz_roslynnykh_klityn_40",
-    "name_ua": "Мітоз рослинних клітин (х40)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "grabovyi",
@@ -6641,11 +6807,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз рослинних клітин",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мітоз рослинних клітин (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -6700,7 +6868,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mitoz_roslynnykh_klityn_a_40",
-    "name_ua": "Мітоз рослинних клітин A (х40)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "grabovyi",
@@ -6710,11 +6878,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз рослинних клітин a",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мітоз рослинних клітин a (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -6769,7 +6939,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mitoz_roslynnykh_klityn_b_40",
-    "name_ua": "Мітоз рослинних клітин B (х40)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "grabovyi",
@@ -6779,11 +6949,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз рослинних клітин b",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мітоз рослинних клітин b (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -6838,7 +7010,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nadnyrnyk_4",
-    "name_ua": "Наднирник (х4)",
+    "name_ua": "Надниркова залоза",
     "name_lat": "Glandula suprarenalis",
     "name_en": "Adrenal gland (cortex and medulla)",
     "source": "grabovyi",
@@ -6848,11 +7020,13 @@ const SLIDES_DB = [
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
+      "надниркова залоза",
       "наднирник",
       "надниркова залоза (кора та мозкова речовина)",
       "glandula suprarenalis",
       "adrenal gland (cortex and medulla)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "наднирник (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клубочкова, пучкова або сітчаста зона кори наднирника",
@@ -6907,7 +7081,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nadnyrnykb_4",
-    "name_ua": "Наднирникb (х4)",
+    "name_ua": "Надниркова залоза",
     "name_lat": "Glandula suprarenalis",
     "name_en": "Adrenal gland (cortex and medulla)",
     "source": "grabovyi",
@@ -6917,11 +7091,13 @@ const SLIDES_DB = [
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
+      "надниркова залоза",
       "наднирникb",
       "надниркова залоза (кора та мозкова речовина)",
       "glandula suprarenalis",
       "adrenal gland (cortex and medulla)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "наднирникb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Клубочкова, пучкова або сітчаста зона кори наднирника",
@@ -6976,21 +7152,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_20",
-    "name_ua": "Нейрофібрили в нейроцитах спинного мозку (х20)",
+    "name_ua": "Нейрофібрили",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "нейрофібрили",
       "нейрофібрили в нейроцитах спинного мозку",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "нейрофібрили в нейроцитах спинного мозку (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7045,21 +7223,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_40",
-    "name_ua": "Нейрофібрили в нейроцитах спинного мозку (х40)",
+    "name_ua": "Нейрофібрили",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "нейрофібрили",
       "нейрофібрили в нейроцитах спинного мозку",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "нейрофібрили в нейроцитах спинного мозку (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7114,21 +7294,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_neyrofibryly_v_neyrotsytakh_spynnoho_mozkua_40",
-    "name_ua": "Нейрофібрили в нейроцитах спинного мозкуA (х40)",
+    "name_ua": "Нейрофібрили",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozkua_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "нейрофібрили",
       "нейрофібрили в нейроцитах спинного мозкуa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "нейрофібрили в нейроцитах спинного мозкуa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7183,7 +7365,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_neposmuhovana_hladka_m_yazova_tkanyna_20",
-    "name_ua": "Непосмугована (гладка) м язова тканина (х20)",
+    "name_ua": "Гладка м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7193,11 +7375,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "гладка м'язова тканина",
       "непосмугована (гладка) м язова тканина",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "непосмугована (гладка) м язова тканина (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7252,7 +7436,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nyrka_20",
-    "name_ua": "Нирка (х20)",
+    "name_ua": "Нирка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7266,7 +7450,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "нирка (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7321,7 +7506,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nyrka_4",
-    "name_ua": "Нирка (х4)",
+    "name_ua": "Нирка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7335,7 +7520,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "нирка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7390,7 +7576,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nytkopodibni_ta_hrybopodibni_sosochky_yazyka_4",
-    "name_ua": "Ниткоподібні та грибоподібні сосочки язика (х4)",
+    "name_ua": "Ниткоподібні та грибоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7404,7 +7590,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ниткоподібні та грибоподібні сосочки язика (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7459,7 +7646,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_nytkopodibni_ta_hrybopodibni_sosochky_yazykaa_4",
-    "name_ua": "Ниткоподібні та грибоподібні сосочки язикаa (х4)",
+    "name_ua": "Ниткоподібні та грибоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7469,11 +7656,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ниткоподібні та грибоподібні сосочки язика",
       "ниткоподібні та грибоподібні сосочки язикаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ниткоподібні та грибоподібні сосочки язикаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7528,7 +7717,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_odnosharovyy_kubichnyy_i_tsylindrychnyy_20a",
-    "name_ua": "Одношаровий кубічний і циліндричний-20a",
+    "name_ua": "Одношаровий кубічний та циліндричний епітелій",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7538,6 +7727,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "одношаровий кубічний та циліндричний епітелій",
       "одношаровий кубічний і циліндричний-20a",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -7597,7 +7787,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pervynna_smuzhka_10",
-    "name_ua": "Первинна смужка (х10)",
+    "name_ua": "Первинна смужка зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -7607,11 +7797,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "первинна смужка зародка",
       "первинна смужка",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "первинна смужка (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -7666,7 +7858,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pervynna_smuzhkaa16_4",
-    "name_ua": "Первинна смужкаA16 (х4)",
+    "name_ua": "Первинна смужка зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -7676,11 +7868,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "первинна смужка зародка",
       "первинна смужкаa16",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "первинна смужкаa16 (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -7735,7 +7929,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pervynna_smuzhkab16_4",
-    "name_ua": "Первинна смужкаB16 (х4)",
+    "name_ua": "Первинна смужка зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -7745,11 +7939,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "первинна смужка зародка",
       "первинна смужкаb16",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "первинна смужкаb16 (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -7804,7 +8000,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_peredmikhurova_zaloza_a_4",
-    "name_ua": "Передміхурова залоза a (х4)",
+    "name_ua": "Передміхурова залоза",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7814,11 +8010,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "передміхурова залоза",
       "передміхурова залоза a",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "передміхурова залоза a (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7873,7 +8071,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_peredmikhurova_zaloza_4",
-    "name_ua": "Передміхурова залоза (х4)",
+    "name_ua": "Передміхурова залоза",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -7887,7 +8085,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "передміхурова залоза (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -7942,7 +8141,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_perekhid_stravokhodu_v_shlunok_b_4",
-    "name_ua": "Перехід стравоходу в шлунок b (х4)",
+    "name_ua": "Перехід стравоходу в шлунок",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "grabovyi",
@@ -7952,11 +8151,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "перехід стравоходу в шлунок",
       "перехід стравоходу в шлунок b",
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "перехід стравоходу в шлунок b (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -8011,7 +8212,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_perekhid_stravokhodu_v_shlunokc_4",
-    "name_ua": "Перехід стравоходу в шлунокc (х4)",
+    "name_ua": "Перехід стравоходу в шлунок",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "grabovyi",
@@ -8021,11 +8222,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "перехід стравоходу в шлунок",
       "перехід стравоходу в шлунокc",
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "перехід стравоходу в шлунокc (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -8080,7 +8283,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pechinka_lyudyny_2_20",
-    "name_ua": "Печінка людини 2 (х20)",
+    "name_ua": "Печінка",
     "name_lat": "Hepar",
     "name_en": "Liver (classic hepatic lobule)",
     "source": "grabovyi",
@@ -8090,11 +8293,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "печінка",
       "печінка людини 2",
       "печінка (класична часточка печінки)",
       "hepar",
       "liver (classic hepatic lobule)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "печінка людини 2 (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральна вена (v. centralis) у центрі часточки",
@@ -8149,7 +8354,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pechinka_lyudyny_2_4",
-    "name_ua": "Печінка людини 2 (х4)",
+    "name_ua": "Печінка",
     "name_lat": "Hepar",
     "name_en": "Liver (classic hepatic lobule)",
     "source": "grabovyi",
@@ -8159,11 +8364,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "печінка",
       "печінка людини 2",
       "печінка (класична часточка печінки)",
       "hepar",
       "liver (classic hepatic lobule)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "печінка людини 2 (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральна вена (v. centralis) у центрі часточки",
@@ -8218,7 +8425,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pechinka_svyni1_4",
-    "name_ua": "Печінка свині1 (х4)",
+    "name_ua": "Печінка",
     "name_lat": "Hepar",
     "name_en": "Liver (classic hepatic lobule)",
     "source": "grabovyi",
@@ -8228,11 +8435,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "печінка",
       "печінка свині1",
       "печінка (класична часточка печінки)",
       "hepar",
       "liver (classic hepatic lobule)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "печінка свині1 (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральна вена (v. centralis) у центрі часточки",
@@ -8287,7 +8496,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pechinka_svyni1a_4",
-    "name_ua": "Печінка свині1a (х4)",
+    "name_ua": "Печінка",
     "name_lat": "Hepar",
     "name_en": "Liver (classic hepatic lobule)",
     "source": "grabovyi",
@@ -8297,11 +8506,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "печінка",
       "печінка свині1a",
       "печінка (класична часточка печінки)",
       "hepar",
       "liver (classic hepatic lobule)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "печінка свині1a (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Центральна вена (v. centralis) у центрі часточки",
@@ -8356,7 +8567,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_platsenta_lyudyny_10",
-    "name_ua": "Плацента людини (х10)",
+    "name_ua": "Плацента людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -8370,7 +8581,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "плацента людини (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8425,7 +8637,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_platsenta_lyudyny_4",
-    "name_ua": "Плацента людини (х4)",
+    "name_ua": "Плацента людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -8439,7 +8651,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "плацента людини (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8494,7 +8707,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_platsenta_lyudynya_10",
-    "name_ua": "Плацента людиниa (х10)",
+    "name_ua": "Плацента людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -8504,11 +8717,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "плацента людини",
       "плацента людиниa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "плацента людиниa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8563,7 +8778,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_povika_4",
-    "name_ua": "Повіка (х4)",
+    "name_ua": "Повік",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -8573,11 +8788,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "повік",
       "повіка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "повіка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8632,7 +8849,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pozdovzhniy_shlif_zuba_4",
-    "name_ua": "Поздовжній шліф зуба (х4)",
+    "name_ua": "Поздовжні шлі зуб",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -8642,11 +8859,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "поздовжні шлі зуб",
       "поздовжній шліф зуба",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поздовжній шліф зуба (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -8701,7 +8920,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pozdovzhniy_shlif_zubaa_4",
-    "name_ua": "Поздовжній шліф зубаa (х4)",
+    "name_ua": "Поздовжні шлі зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -8711,11 +8930,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "поздовжні шлі зуба",
       "поздовжній шліф зубаa",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поздовжній шліф зубаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -8770,21 +8991,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_4",
-    "name_ua": "Поперечний зріз діафізу трубчастої кістки (х4)",
+    "name_ua": "Пластинчаста кісткова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Шморлем (тіонін + пікринова кислота)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "пластинчаста кісткова тканина",
       "поперечний зріз діафізу трубчастої кістки",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз діафізу трубчастої кістки (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8839,21 +9062,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_40",
-    "name_ua": "Поперечний зріз діафізу трубчастої кістки (х40)",
+    "name_ua": "Пластинчаста кісткова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Шморлем (тіонін + пікринова кислота)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "пластинчаста кісткова тканина",
       "поперечний зріз діафізу трубчастої кістки",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз діафізу трубчастої кістки (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8908,21 +9133,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_10",
-    "name_ua": "Поперечний зріз діафізу трубчастої кісткиA (х10)",
+    "name_ua": "Пластинчаста кісткова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Шморлем (тіонін + пікринова кислота)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "пластинчаста кісткова тканина",
       "поперечний зріз діафізу трубчастої кісткиa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз діафізу трубчастої кісткиa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -8977,21 +9204,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_4",
-    "name_ua": "Поперечний зріз діафізу трубчастої кісткиA (х4)",
+    "name_ua": "Пластинчаста кісткова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Шморлем (тіонін + пікринова кислота)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "пластинчаста кісткова тканина",
       "поперечний зріз діафізу трубчастої кісткиa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз діафізу трубчастої кісткиa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -9046,7 +9275,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_zarodka_kurky_4",
-    "name_ua": "Поперечний зріз зародка курки-4&&",
+    "name_ua": "Поперечни зрі зародк курк-4&&",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -9056,6 +9285,7 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "поперечни зрі зародк курк-4&&",
       "поперечний зріз зародка курки-4&&",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
@@ -9115,7 +9345,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_zarodka_kurkya_4",
-    "name_ua": "Поперечний зріз зародка куркиA (х4)",
+    "name_ua": "Поперечни зрі зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -9125,11 +9355,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "поперечни зрі зародк курки",
       "поперечний зріз зародка куркиa",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз зародка куркиa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -9184,7 +9416,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_zarodka_kurkyb_4",
-    "name_ua": "Поперечний зріз зародка куркиB (х4)",
+    "name_ua": "Поперечни зрі зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -9194,11 +9426,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "поперечни зрі зародк курки",
       "поперечний зріз зародка куркиb",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз зародка куркиb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -9253,7 +9487,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_zarodka_kurkye_4",
-    "name_ua": "Поперечний зріз зародка куркиe (х4)",
+    "name_ua": "Поперечни зрі зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -9263,11 +9497,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "поперечни зрі зародк курки",
       "поперечний зріз зародка куркиe",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз зародка куркиe (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -9322,7 +9558,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_zarodka_kurkyf_4",
-    "name_ua": "Поперечний зріз зародка куркиf (х4)",
+    "name_ua": "Поперечни зрі зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -9332,11 +9568,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "поперечни зрі зародк курки",
       "поперечний зріз зародка куркиf",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз зародка куркиf (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -9391,7 +9629,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_nervovoho_stovbura_4",
-    "name_ua": "Поперечний зріз нервового стовбура (х4)",
+    "name_ua": "Поперечни зрі нервовог стовбур",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -9401,11 +9639,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "поперечни зрі нервовог стовбур",
       "поперечний зріз нервового стовбура",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз нервового стовбура (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -9460,7 +9700,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_poperechnyy_zriz_spynnoho_mozku_4",
-    "name_ua": "Поперечний зріз спинного мозку (х4)",
+    "name_ua": "Поперечни зрі спинног мозк",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -9470,11 +9710,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "поперечни зрі спинног мозк",
       "поперечний зріз спинного мозку",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "поперечний зріз спинного мозку (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -9529,7 +9771,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryvushna_slynna_zaloza_10",
-    "name_ua": "Привушна слинна залоза (х10)",
+    "name_ua": "Привушна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -9543,7 +9785,8 @@ const SLIDES_DB = [
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "привушна слинна залоза (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -9598,7 +9841,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryvushna_slynna_zaloza_20",
-    "name_ua": "Привушна слинна залоза (х20)",
+    "name_ua": "Привушна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -9612,7 +9855,8 @@ const SLIDES_DB = [
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "привушна слинна залоза (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -9667,7 +9911,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryvushna_slynna_zaloza3_40",
-    "name_ua": "Привушна слинна залоза3 (х40)",
+    "name_ua": "Привушна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -9677,11 +9921,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "привушна слинна залоза",
       "привушна слинна залоза3",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "привушна слинна залоза3 (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -9736,7 +9982,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_prydatok_yayechka_4",
-    "name_ua": "Придаток яєчка (х4)",
+    "name_ua": "Придато яєчк",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -9746,11 +9992,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "придато яєчк",
       "придаток яєчка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "придаток яєчка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -9805,7 +10053,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryshchytopodibna_zaloza_10",
-    "name_ua": "Прищитоподібна залоза (х10)",
+    "name_ua": "Прищитоподібна залоза",
     "name_lat": "Glandula parathyroidea",
     "name_en": "Parathyroid gland",
     "source": "grabovyi",
@@ -9819,7 +10067,8 @@ const SLIDES_DB = [
       "прищитоподібна залоза (паращитоподібна)",
       "glandula parathyroidea",
       "parathyroid gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "прищитоподібна залоза (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Скупчення головних паратироцитів",
@@ -9874,7 +10123,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryshchytopodibna_zaloza_4",
-    "name_ua": "Прищитоподібна залоза (х4)",
+    "name_ua": "Прищитоподібна залоза",
     "name_lat": "Glandula parathyroidea",
     "name_en": "Parathyroid gland",
     "source": "grabovyi",
@@ -9888,7 +10137,8 @@ const SLIDES_DB = [
       "прищитоподібна залоза (паращитоподібна)",
       "glandula parathyroidea",
       "parathyroid gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "прищитоподібна залоза (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Скупчення головних паратироцитів",
@@ -9943,7 +10193,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pryshchytopodibna_zalozaa_10",
-    "name_ua": "Прищитоподібна залозаa (х10)",
+    "name_ua": "Прищитоподібна залоза",
     "name_lat": "Glandula parathyroidea",
     "name_en": "Parathyroid gland",
     "source": "grabovyi",
@@ -9953,11 +10203,13 @@ const SLIDES_DB = [
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
+      "прищитоподібна залоза",
       "прищитоподібна залозаa",
       "прищитоподібна залоза (паращитоподібна)",
       "glandula parathyroidea",
       "parathyroid gland",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "прищитоподібна залозаa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Скупчення головних паратироцитів",
@@ -10012,7 +10264,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pukhka_voloknysta_spoluchna_tkanyna_10",
-    "name_ua": "Пухка волокниста сполучна тканина (х10)",
+    "name_ua": "Пухк волокнист сполучн тканин",
     "name_lat": "Textus connectivus fibrosus laxus",
     "name_en": "Loose fibrous connective tissue",
     "source": "grabovyi",
@@ -10022,11 +10274,13 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
+      "пухк волокнист сполучн тканин",
       "пухка волокниста сполучна тканина",
       "пухка волокниста сполучна тканина",
       "textus connectivus fibrosus laxus",
       "loose fibrous connective tissue",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пухка волокниста сполучна тканина (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Фібробласт з довгими відростками та світлим овальним ядром",
@@ -10081,7 +10335,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pukhka_voloknysta_spoluchna_tkanyna_20",
-    "name_ua": "Пухка волокниста сполучна тканина (х20)",
+    "name_ua": "Пухк волокнист сполучн тканин",
     "name_lat": "Textus connectivus fibrosus laxus",
     "name_en": "Loose fibrous connective tissue",
     "source": "grabovyi",
@@ -10091,11 +10345,13 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
+      "пухк волокнист сполучн тканин",
       "пухка волокниста сполучна тканина",
       "пухка волокниста сполучна тканина",
       "textus connectivus fibrosus laxus",
       "loose fibrous connective tissue",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пухка волокниста сполучна тканина (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Фібробласт з довгими відростками та світлим овальним ядром",
@@ -10150,7 +10406,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pukhka_voloknysta_spoluchna_tkanyna_40",
-    "name_ua": "Пухка волокниста сполучна тканина (х40)",
+    "name_ua": "Пухк волокнист сполучн тканин",
     "name_lat": "Textus connectivus fibrosus laxus",
     "name_en": "Loose fibrous connective tissue",
     "source": "grabovyi",
@@ -10160,11 +10416,13 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
+      "пухк волокнист сполучн тканин",
       "пухка волокниста сполучна тканина",
       "пухка волокниста сполучна тканина",
       "textus connectivus fibrosus laxus",
       "loose fibrous connective tissue",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пухка волокниста сполучна тканина (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Фібробласт з довгими відростками та світлим овальним ядром",
@@ -10219,7 +10477,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pukhka_voloknysta_spoluchna_tkanynaa_40",
-    "name_ua": "Пухка волокниста сполучна тканинаA (х40)",
+    "name_ua": "Пухк волокнист сполучн тканина",
     "name_lat": "Textus connectivus fibrosus laxus",
     "name_en": "Loose fibrous connective tissue",
     "source": "grabovyi",
@@ -10229,11 +10487,13 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
+      "пухк волокнист сполучн тканина",
       "пухка волокниста сполучна тканинаa",
       "пухка волокниста сполучна тканина",
       "textus connectivus fibrosus laxus",
       "loose fibrous connective tissue",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пухка волокниста сполучна тканинаa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Фібробласт з довгими відростками та світлим овальним ядром",
@@ -10288,7 +10548,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pihmentni_klityny_shkiry_puholovka_10",
-    "name_ua": "Пігментні клітини шкіри пуголовка (х10)",
+    "name_ua": "Пігментні клітини",
     "name_lat": "Melanocyti cutis",
     "name_en": "Pigment cells (melanocytes)",
     "source": "grabovyi",
@@ -10298,11 +10558,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "пігментні клітини",
       "пігментні клітини шкіри пуголовка",
       "пігментні клітини шкіри (меланоцити)",
       "melanocyti cutis",
       "pigment cells (melanocytes)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пігментні клітини шкіри пуголовка (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Зірчасте тіло меланоцита з темно-коричневими гранулами",
@@ -10357,7 +10619,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pihmentni_klityny_shkiry_puholovka_20",
-    "name_ua": "Пігментні клітини шкіри пуголовка (х20)",
+    "name_ua": "Пігментні клітини",
     "name_lat": "Melanocyti cutis",
     "name_en": "Pigment cells (melanocytes)",
     "source": "grabovyi",
@@ -10367,11 +10629,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "пігментні клітини",
       "пігментні клітини шкіри пуголовка",
       "пігментні клітини шкіри (меланоцити)",
       "melanocyti cutis",
       "pigment cells (melanocytes)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "пігментні клітини шкіри пуголовка (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Зірчасте тіло меланоцита з темно-коричневими гранулами",
@@ -10426,7 +10690,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pid_yazykova_slynna_zaloza_10",
-    "name_ua": "Під язикова слинна залоза (х10)",
+    "name_ua": "Під'язикова слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10436,11 +10700,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "під'язикова слинна залоза",
       "під язикова слинна залоза",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "під язикова слинна залоза (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -10495,7 +10761,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshelepna_slynna_zaloza_10a",
-    "name_ua": "Підшелепна слинна залоза-10a",
+    "name_ua": "Підщелепна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10505,6 +10771,7 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підщелепна слинна залоза",
       "підшелепна слинна залоза-10a",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
@@ -10564,7 +10831,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshelepna_slynna_zaloza_20",
-    "name_ua": "Підшелепна слинна залоза (х20)",
+    "name_ua": "Підщелепна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10574,11 +10841,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підщелепна слинна залоза",
       "підшелепна слинна залоза",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "підшелепна слинна залоза (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -10633,7 +10902,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshelepna_slynna_zaloza_20a",
-    "name_ua": "Підшелепна слинна залоза-20a",
+    "name_ua": "Підщелепна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10643,6 +10912,7 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підщелепна слинна залоза",
       "підшелепна слинна залоза-20a",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
@@ -10702,7 +10972,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshelepna_slynna_zaloza_40",
-    "name_ua": "Підшелепна слинна залоза (х40)",
+    "name_ua": "Підщелепна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10712,11 +10982,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підщелепна слинна залоза",
       "підшелепна слинна залоза",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
       "salivary gland (acini and ducts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "підшелепна слинна залоза (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Серозні ацинуси або посмуговані вивідні протоки",
@@ -10771,7 +11043,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshelepna_slynna_zaloza_40a",
-    "name_ua": "Підшелепна слинна залоза-40a",
+    "name_ua": "Підщелепна слинна залоза",
     "name_lat": "Glandula salivatoria",
     "name_en": "Salivary gland (acini and ducts)",
     "source": "grabovyi",
@@ -10781,6 +11053,7 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підщелепна слинна залоза",
       "підшелепна слинна залоза-40a",
       "слинна залоза (кінцеві відділи та протоки)",
       "glandula salivatoria",
@@ -10840,7 +11113,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshlunkova_zaloza3_20",
-    "name_ua": "Підшлункова залоза3 (х20)",
+    "name_ua": "Підшлункова залоза",
     "name_lat": "Pancreas",
     "name_en": "Pancreas (acini and islets of Langerhans)",
     "source": "grabovyi",
@@ -10850,11 +11123,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підшлункова залоза",
       "підшлункова залоза3",
       "підшлункова залоза (ацинуси та острівці лангерганса)",
       "pancreas",
       "pancreas (acini and islets of langerhans)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "підшлункова залоза3 (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий ендокринний острівець Лангерганса серед темних ацинусів",
@@ -10909,7 +11184,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_pidshlunkova_zalozab_20",
-    "name_ua": "Підшлункова залозаb (х20)",
+    "name_ua": "Підшлункова залоза",
     "name_lat": "Pancreas",
     "name_en": "Pancreas (acini and islets of Langerhans)",
     "source": "grabovyi",
@@ -10919,11 +11194,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "підшлункова залоза",
       "підшлункова залозаb",
       "підшлункова залоза (ацинуси та острівці лангерганса)",
       "pancreas",
       "pancreas (acini and islets of langerhans)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "підшлункова залозаb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий ендокринний острівець Лангерганса серед темних ацинусів",
@@ -10978,7 +11255,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_retykulotsyty_v_krovi_lyudyny_40",
-    "name_ua": "Ретикулоцити в крові людини (х40)",
+    "name_ua": "Ретикулоцит в крові людин",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -10988,11 +11265,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ретикулоцит в крові людин",
       "ретикулоцити в крові людини",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ретикулоцити в крові людини (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11047,7 +11326,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_retykulotsyty_v_krovi_lyudynya_40",
-    "name_ua": "Ретикулоцити в крові людиниA (х40)",
+    "name_ua": "Ретикулоцит в крові людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11057,11 +11336,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ретикулоцит в крові людини",
       "ретикулоцити в крові людиниa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ретикулоцити в крові людиниa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11116,13 +11397,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_retykulyarna_tkanyna_20",
-    "name_ua": "Ретикулярна тканина (х20)",
+    "name_ua": "Ретикулярна тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11130,7 +11411,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ретикулярна тканина (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11185,21 +11467,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_retykulyarna_tkanyna_a_20",
-    "name_ua": "Ретикулярна тканина A (х20)",
+    "name_ua": "Ретикулярна тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_a_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ретикулярна тканина",
       "ретикулярна тканина a",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ретикулярна тканина a (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11254,21 +11538,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_retykulyarna_tkanyna_b_20",
-    "name_ua": "Ретикулярна тканина B (х20)",
+    "name_ua": "Ретикулярна тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_b_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ретикулярна тканина",
       "ретикулярна тканина b",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "ретикулярна тканина b (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11323,7 +11609,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rohivka_10",
-    "name_ua": "Рогівка (х10)",
+    "name_ua": "Рогівк",
     "name_lat": "Cornea oculi",
     "name_en": "Cornea of the eye",
     "source": "grabovyi",
@@ -11333,11 +11619,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "рогівк",
       "рогівка",
       "рогівка ока (багатошаровий плоский незроговілий епітелій)",
       "cornea oculi",
       "cornea of the eye",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "рогівка (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Передній багатошаровий епітелій або власна речовина рогівки",
@@ -11392,7 +11680,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_mezenkhimy_10",
-    "name_ua": "Розвиток кістки на місці мезенхіми (х10)",
+    "name_ua": "Розвиток кістки з мезенхіми",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11402,11 +11690,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки з мезенхіми",
       "розвиток кістки на місці мезенхіми",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці мезенхіми (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11461,7 +11751,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_mezenkhimy_20",
-    "name_ua": "Розвиток кістки на місці мезенхіми (х20)",
+    "name_ua": "Розвиток кістки з мезенхіми",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11471,11 +11761,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки з мезенхіми",
       "розвиток кістки на місці мезенхіми",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці мезенхіми (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11530,7 +11822,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_mezenkhimya_10",
-    "name_ua": "Розвиток кістки на місці мезенхімиA (х10)",
+    "name_ua": "Розвиток кістки з мезенхіми",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11540,11 +11832,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки з мезенхіми",
       "розвиток кістки на місці мезенхімиa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці мезенхімиa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11599,7 +11893,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_mezenkhimya_20",
-    "name_ua": "Розвиток кістки на місці мезенхімиA (х20)",
+    "name_ua": "Розвиток кістки з мезенхіми",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11609,11 +11903,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки з мезенхіми",
       "розвиток кістки на місці мезенхімиa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці мезенхімиa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11668,7 +11964,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_khryashcha_4",
-    "name_ua": "Розвиток кістки на місці хряща (х4)",
+    "name_ua": "Розвиток кістки на місці хряща",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11682,7 +11978,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці хряща (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11737,7 +12034,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_khryashchaa_4",
-    "name_ua": "Розвиток кістки на місці хрящаA (х4)",
+    "name_ua": "Розвиток кістки на місці хряща",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11747,11 +12044,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки на місці хряща",
       "розвиток кістки на місці хрящаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці хрящаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11806,7 +12105,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_khryashchab_4",
-    "name_ua": "Розвиток кістки на місці хрящаB (х4)",
+    "name_ua": "Розвиток кістки на місці хряща",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11816,11 +12115,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки на місці хряща",
       "розвиток кістки на місці хрящаb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці хрящаb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11875,7 +12176,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rozvytok_kistky_na_mistsi_khryashchac_4",
-    "name_ua": "Розвиток кістки на місці хрящаC (х4)",
+    "name_ua": "Розвиток кістки на місці хряща",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -11885,11 +12186,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "розвиток кістки на місці хряща",
       "розвиток кістки на місці хрящаc",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "розвиток кістки на місці хрящаc (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -11944,21 +12247,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazia_20",
-    "name_ua": "Рухове нервове закінчення у скелетному м язіA (х20)",
+    "name_ua": "Рухове нервове закінчення",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazia_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "рухове нервове закінчення",
       "рухове нервове закінчення у скелетному м язіa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "рухове нервове закінчення у скелетному м язіa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12013,7 +12318,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_selezinka_4",
-    "name_ua": "Селезінка (х4)",
+    "name_ua": "Селезінка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12027,7 +12332,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "селезінка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12082,7 +12388,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_selezinkaa_4",
-    "name_ua": "Селезінкаa (х4)",
+    "name_ua": "Селезінка",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12092,11 +12398,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "селезінка",
       "селезінкаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "селезінкаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12151,7 +12459,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_sechovyy_mikhur_4",
-    "name_ua": "Сечовий міхур (х4)",
+    "name_ua": "Сечови міху",
     "name_lat": "Ureter et vesica urinaria (urothelium)",
     "name_en": "Urinary tract: ureter and urinary bladder (urothelium)",
     "source": "grabovyi",
@@ -12161,11 +12469,13 @@ const SLIDES_DB = [
     "system": "urinary",
     "system_ua": "Сечовидільна система",
     "synonyms": [
+      "сечови міху",
       "сечовий міхур",
       "сечовивідні шляхи (перехідний епітелій / уротелій)",
       "ureter et vesica urinaria (urothelium)",
       "urinary tract: ureter and urinary bladder (urothelium)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "сечовий міхур (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Великі парасолькові (куполоподібні) клітини уротелію",
@@ -12220,7 +12530,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_sechovid_4",
-    "name_ua": "Сечовід (х4)",
+    "name_ua": "Сечові",
     "name_lat": "Ureter et vesica urinaria (urothelium)",
     "name_en": "Urinary tract: ureter and urinary bladder (urothelium)",
     "source": "grabovyi",
@@ -12230,11 +12540,13 @@ const SLIDES_DB = [
     "system": "urinary",
     "system_ua": "Сечовидільна система",
     "synonyms": [
+      "сечові",
       "сечовід",
       "сечовивідні шляхи (перехідний епітелій / уротелій)",
       "ureter et vesica urinaria (urothelium)",
       "urinary tract: ureter and urinary bladder (urothelium)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "сечовід (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Великі парасолькові (куполоподібні) клітини уротелію",
@@ -12289,7 +12601,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_smakovi_brunky_sosochkiv_yazyka_20",
-    "name_ua": "Смакові бруньки сосочків язика (х20)",
+    "name_ua": "Смакові бруньк сосочкі язик",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12299,11 +12611,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "смакові бруньк сосочкі язик",
       "смакові бруньки сосочків язика",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "смакові бруньки сосочків язика (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12358,7 +12672,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_smakovi_brunky_sosochkiv_yazyka_40",
-    "name_ua": "Смакові бруньки сосочків язика (х40)",
+    "name_ua": "Смакові бруньк сосочкі язик",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12368,11 +12682,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "смакові бруньк сосочкі язик",
       "смакові бруньки сосочків язика",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "смакові бруньки сосочків язика (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12427,7 +12743,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_smakovi_brunky_sosochkiv_yazyka_40a",
-    "name_ua": "Смакові бруньки сосочків язика-40a",
+    "name_ua": "Смакові бруньк сосочкі язик-40a",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12437,6 +12753,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "смакові бруньк сосочкі язик-40a",
       "смакові бруньки сосочків язика-40a",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -12496,7 +12813,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_somity_khorda_nervova_trubka_zarodka_kurky_4",
-    "name_ua": "Соміти, хорда, нервова трубка зародка курки (х4)",
+    "name_ua": "Соміт, хорд, нервов трубк зародк курк",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -12506,11 +12823,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "соміт, хорд, нервов трубк зародк курк",
       "соміти, хорда, нервова трубка зародка курки",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "соміти, хорда, нервова трубка зародка курки (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -12565,7 +12884,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_somity_khorda_nervova_trubka_zarodka_kurkyb_4",
-    "name_ua": "Соміти, хорда, нервова трубка зародка куркиB (х4)",
+    "name_ua": "Соміт, хорд, нервов трубк зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -12575,11 +12894,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "соміт, хорд, нервов трубк зародк курки",
       "соміти, хорда, нервова трубка зародка куркиb",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "соміти, хорда, нервова трубка зародка куркиb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -12634,7 +12955,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_somity_khorda_nervova_trubka_zarodka_kurkyd_10",
-    "name_ua": "Соміти, хорда, нервова трубка зародка куркиd (х10)",
+    "name_ua": "Соміт, хорд, нервов трубк зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -12644,11 +12965,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "соміт, хорд, нервов трубк зародк курки",
       "соміти, хорда, нервова трубка зародка куркиd",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "соміти, хорда, нервова трубка зародка куркиd (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -12703,7 +13026,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_somity_khorda_nervova_trubka_zarodka_kurkye_10",
-    "name_ua": "Соміти, хорда, нервова трубка зародка куркиe (х10)",
+    "name_ua": "Соміт, хорд, нервов трубк зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -12713,11 +13036,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "соміт, хорд, нервов трубк зародк курки",
       "соміти, хорда, нервова трубка зародка куркиe",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "соміти, хорда, нервова трубка зародка куркиe (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -12772,7 +13097,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_spiralnyy_kortiyiv_orhan_10",
-    "name_ua": "Спіральний (Кортіїв) орган (х10)",
+    "name_ua": "Спіральни (Кортії) орга",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12782,11 +13107,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "спіральни (кортії) орга",
       "спіральний (кортіїв) орган",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "спіральний (кортіїв) орган (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12841,7 +13168,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_spiralnyy_kortiyiv_orhan_20",
-    "name_ua": "Спіральний (Кортіїв) орган (х20)",
+    "name_ua": "Спіральни (Кортії) орга",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12851,11 +13178,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "спіральни (кортії) орга",
       "спіральний (кортіїв) орган",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "спіральний (кортіїв) орган (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -12910,7 +13239,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_stravokhida_4",
-    "name_ua": "Стравохідa (х4)",
+    "name_ua": "Стравохід",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "grabovyi",
@@ -12920,11 +13249,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "стравохід",
       "стравохідa",
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "стравохідa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -12979,7 +13310,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_stinka_sertsya_10",
-    "name_ua": "Стінка серця (х10)",
+    "name_ua": "Стінк серц",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -12989,11 +13320,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "стінк серц",
       "стінка серця",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "стінка серця (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -13048,7 +13381,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_stinka_sertsyaa_10",
-    "name_ua": "Стінка серцяa (х10)",
+    "name_ua": "Стінк серця",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -13058,11 +13391,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "стінк серця",
       "стінка серцяa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "стінка серцяa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -13117,7 +13452,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tymusa_4",
-    "name_ua": "Тимусa (х4)",
+    "name_ua": "Тимус",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -13127,11 +13462,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тимус",
       "тимусa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тимусa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -13186,7 +13523,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tovsta_kyshka_10",
-    "name_ua": "Товста кишка (х10)",
+    "name_ua": "Товста кишка",
     "name_lat": "Intestinum crassum",
     "name_en": "Large intestine (crypts and goblet cells)",
     "source": "grabovyi",
@@ -13200,7 +13537,8 @@ const SLIDES_DB = [
       "товста кишка (глибокі крипти та келихоподібні клітини)",
       "intestinum crassum",
       "large intestine (crypts and goblet cells)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "товста кишка (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Численні світлі келихоподібні клітини у криптах",
@@ -13255,7 +13593,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tovsta_kyshka_4",
-    "name_ua": "Товста кишка (х4)",
+    "name_ua": "Товста кишка",
     "name_lat": "Intestinum crassum",
     "name_en": "Large intestine (crypts and goblet cells)",
     "source": "grabovyi",
@@ -13269,7 +13607,8 @@ const SLIDES_DB = [
       "товста кишка (глибокі крипти та келихоподібні клітини)",
       "intestinum crassum",
       "large intestine (crypts and goblet cells)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "товста кишка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Численні світлі келихоподібні клітини у криптах",
@@ -13324,7 +13663,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tonka_kyshka_4",
-    "name_ua": "Тонка кишка (х4)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "grabovyi",
@@ -13338,7 +13677,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тонка кишка (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -13393,7 +13733,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tonka_kyshkaa_4",
-    "name_ua": "Тонка кишкаa (х4)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "grabovyi",
@@ -13403,11 +13743,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "тонка кишка",
       "тонка кишкаa",
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тонка кишкаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -13462,7 +13804,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tonka_kyshkab_4",
-    "name_ua": "Тонка кишкаb (х4)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "grabovyi",
@@ -13472,11 +13814,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "тонка кишка",
       "тонка кишкаb",
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тонка кишкаb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -13531,7 +13875,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_trakheya_a_4",
-    "name_ua": "Трахея a (х4)",
+    "name_ua": "Трахея",
     "name_lat": "Trachea",
     "name_en": "Trachea",
     "source": "grabovyi",
@@ -13541,11 +13885,13 @@ const SLIDES_DB = [
     "system": "respiratory",
     "system_ua": "Дихальна система",
     "synonyms": [
+      "трахея",
       "трахея a",
       "трахея (гіалінове півкільце та війчастий епітелій)",
       "trachea",
       "trachea",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "трахея a (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Гіаліновий хрящ трахеї або війчастий епітелій слизової",
@@ -13600,7 +13946,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_trakheya_10",
-    "name_ua": "Трахея (х10)",
+    "name_ua": "Трахея",
     "name_lat": "Trachea",
     "name_en": "Trachea",
     "source": "grabovyi",
@@ -13614,7 +13960,8 @@ const SLIDES_DB = [
       "трахея (гіалінове півкільце та війчастий епітелій)",
       "trachea",
       "trachea",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "трахея (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Гіаліновий хрящ трахеї або війчастий епітелій слизової",
@@ -13669,7 +14016,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_trakheya_4",
-    "name_ua": "Трахея (х4)",
+    "name_ua": "Трахея",
     "name_lat": "Trachea",
     "name_en": "Trachea",
     "source": "grabovyi",
@@ -13683,7 +14030,8 @@ const SLIDES_DB = [
       "трахея (гіалінове півкільце та війчастий епітелій)",
       "trachea",
       "trachea",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "трахея (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Гіаліновий хрящ трахеї або війчастий епітелій слизової",
@@ -13738,7 +14086,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_trakheyaa_10",
-    "name_ua": "Трахеяa (х10)",
+    "name_ua": "Трахея",
     "name_lat": "Trachea",
     "name_en": "Trachea",
     "source": "grabovyi",
@@ -13748,11 +14096,13 @@ const SLIDES_DB = [
     "system": "respiratory",
     "system_ua": "Дихальна система",
     "synonyms": [
+      "трахея",
       "трахеяa",
       "трахея (гіалінове півкільце та війчастий епітелій)",
       "trachea",
       "trachea",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "трахеяa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Гіаліновий хрящ трахеї або війчастий епітелій слизової",
@@ -13807,7 +14157,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tulubova_ta_amniotychna_skladky_zarodka_kurky_4",
-    "name_ua": "Тулубова та амніотична складки зародка курки (х4)",
+    "name_ua": "Тулубов т амніотичн складк зародк курк",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -13817,11 +14167,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "тулубов т амніотичн складк зародк курк",
       "тулубова та амніотична складки зародка курки",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тулубова та амніотична складки зародка курки (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -13876,7 +14228,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tulubova_ta_amniotychna_skladky_zarodka_kurkyd_4",
-    "name_ua": "Тулубова та амніотична складки зародка куркиd (х4)",
+    "name_ua": "Тулубов т амніотичн складк зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -13886,11 +14238,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "тулубов т амніотичн складк зародк курки",
       "тулубова та амніотична складки зародка куркиd",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тулубова та амніотична складки зародка куркиd (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -13945,7 +14299,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tulubova_ta_amniotychna_skladky_zarodka_kurkye_4",
-    "name_ua": "Тулубова та амніотична складки зародка куркиe (х4)",
+    "name_ua": "Тулубов т амніотичн складк зародк курки",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "grabovyi",
@@ -13955,11 +14309,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "тулубов т амніотичн складк зародк курки",
       "тулубова та амніотична складки зародка куркиe",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тулубова та амніотична складки зародка куркиe (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -14014,21 +14370,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_khromatofilna_rechovyna_20",
-    "name_ua": "Хроматофільна речовина (х20)",
+    "name_ua": "Хроматофільна речовина (тільця Ніссля)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovyna_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Тіонін (метод Ніссля)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "хроматофільна речовина (тільця ніссля)",
       "хроматофільна речовина",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "хроматофільна речовина (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14083,21 +14441,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_khromatofilna_rechovyna_40",
-    "name_ua": "Хроматофільна речовина (х40)",
+    "name_ua": "Хроматофільна речовина (тільця Ніссля)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovyna_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Тіонін (метод Ніссля)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "хроматофільна речовина (тільця ніссля)",
       "хроматофільна речовина",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "хроматофільна речовина (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14152,21 +14512,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_khromatofilna_rechovynaa_20",
-    "name_ua": "Хроматофільна речовинаA (х20)",
+    "name_ua": "Хроматофільна речовина (тільця Ніссля)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovynaa_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Тіонін (метод Ніссля)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "хроматофільна речовина (тільця ніссля)",
       "хроматофільна речовинаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "хроматофільна речовинаa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14221,21 +14583,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_khromatofilna_rechovynaa_40",
-    "name_ua": "Хроматофільна речовинаA (х40)",
+    "name_ua": "Хроматофільна речовина (тільця Ніссля)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovynaa_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Тіонін (метод Ніссля)",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "хроматофільна речовина (тільця ніссля)",
       "хроматофільна речовинаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "хроматофільна речовинаa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14290,13 +14654,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_chervonyy_kistkovyy_mozok_10",
-    "name_ua": "Червоний кістковий мозок (х10)",
+    "name_ua": "Червоний кістковий мозок",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_chervonyy_kistkovyy_mozok_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14304,7 +14668,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "червоний кістковий мозок (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14359,13 +14724,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_chervonyy_kistkovyy_mozok_20",
-    "name_ua": "Червоний кістковий мозок (х20)",
+    "name_ua": "Червоний кістковий мозок",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_chervonyy_kistkovyy_mozok_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14373,7 +14738,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "червоний кістковий мозок (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14428,13 +14794,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_chervonyy_kistkovyy_mozok_40",
-    "name_ua": "Червоний кістковий мозок (х40)",
+    "name_ua": "Червоний кістковий мозок",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_chervonyy_kistkovyy_mozok_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14442,7 +14808,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "червоний кістковий мозок (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14497,21 +14864,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_chervonyy_kistkovyy_mozoka_10",
-    "name_ua": "Червоний кістковий мозокa (х10)",
+    "name_ua": "Червоний кістковий мозок",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_chervonyy_kistkovyy_mozoka_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "червоний кістковий мозок",
       "червоний кістковий мозокa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "червоний кістковий мозокa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14566,7 +14935,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_chutlyvyy_hanhliy_4",
-    "name_ua": "Чутливий ганглій (х4)",
+    "name_ua": "Спинномозковий ганглій",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14576,11 +14945,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "спинномозковий ганглій",
       "чутливий ганглій",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "чутливий ганглій (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14635,7 +15006,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_z_volosom_4",
-    "name_ua": "Шкіра з волосом (х4)",
+    "name_ua": "Шкір з волосо",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14645,11 +15016,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "шкір з волосо",
       "шкіра з волосом",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра з волосом (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14704,7 +15077,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_z_volosoma_4",
-    "name_ua": "Шкіра з волосомa (х4)",
+    "name_ua": "Шкір з волосом",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14714,11 +15087,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "шкір з волосом",
       "шкіра з волосомa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра з волосомa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14773,7 +15148,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_z_volosomb_4",
-    "name_ua": "Шкіра з волосомb (х4)",
+    "name_ua": "Шкір з волосом",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14783,11 +15158,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "шкір з волосом",
       "шкіра з волосомb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра з волосомb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14842,7 +15219,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_z_volosomc_4",
-    "name_ua": "Шкіра з волосомc (х4)",
+    "name_ua": "Шкір з волосом",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14852,11 +15229,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "шкір з волосом",
       "шкіра з волосомc",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра з волосомc (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14911,7 +15290,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_paltsya_lyudynya_4",
-    "name_ua": "Шкіра пальця людиниa (х4)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14921,11 +15300,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людиниa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра пальця людиниa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -14980,7 +15361,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_paltsya_lyudynyb_4",
-    "name_ua": "Шкіра пальця людиниb (х4)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -14990,11 +15371,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людиниb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра пальця людиниb (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -15049,7 +15432,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shkira_paltsya_lyudynyc_4",
-    "name_ua": "Шкіра пальця людиниc (х4)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -15059,11 +15442,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людиниc",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шкіра пальця людиниc (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -15118,13 +15503,13 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shlif_korenya_zuba_4",
-    "name_ua": "Шліф кореня зуба (х4)",
+    "name_ua": "Шліф кореня зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shlif_korenya_zuba_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Незабарвлений шліф",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -15132,7 +15517,8 @@ const SLIDES_DB = [
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шліф кореня зуба (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -15187,21 +15573,23 @@ const SLIDES_DB = [
   },
   {
     "id": "g_shlif_korenya_zubaa_4",
-    "name_ua": "Шліф кореня зубаa (х4)",
+    "name_ua": "Шліф кореня зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shlif_korenya_zubaa_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Незабарвлений шліф",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "шліф кореня зуба",
       "шліф кореня зубаa",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "шліф кореня зубаa (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -15256,7 +15644,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechko_4",
-    "name_ua": "Яєчко (х4)",
+    "name_ua": "Яєчко",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -15270,7 +15658,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчко (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -15325,7 +15714,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechnyk_10",
-    "name_ua": "Яєчник (х10)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "grabovyi",
@@ -15339,7 +15728,8 @@ const SLIDES_DB = [
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчник (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -15394,7 +15784,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechnyk_20",
-    "name_ua": "Яєчник (х20)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "grabovyi",
@@ -15408,7 +15798,8 @@ const SLIDES_DB = [
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчник (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -15463,7 +15854,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechnyk_4",
-    "name_ua": "Яєчник (х4)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "grabovyi",
@@ -15477,7 +15868,8 @@ const SLIDES_DB = [
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчник (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -15532,7 +15924,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechnyka_20",
-    "name_ua": "Яєчникa (х20)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "grabovyi",
@@ -15542,11 +15934,13 @@ const SLIDES_DB = [
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
+      "яєчник",
       "яєчникa",
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчникa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -15601,7 +15995,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_yayechnykb_20",
-    "name_ua": "Яєчникb (х20)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "grabovyi",
@@ -15611,11 +16005,13 @@ const SLIDES_DB = [
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
+      "яєчник",
       "яєчникb",
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "яєчникb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -15670,7 +16066,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_hanhlyy_40kh",
-    "name_ua": "ганглий 40х",
+    "name_ua": "гангли 40х",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -15680,6 +16076,7 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "гангли 40х",
       "ганглий 40х",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -15739,7 +16136,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_epiteliy_kyshky_bezzubky_40",
-    "name_ua": "епітелій кишки беззубки (х40)",
+    "name_ua": "Багаторядний війчастий епітелій",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -15749,11 +16146,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "багаторядний війчастий епітелій",
       "епітелій кишки беззубки",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "епітелій кишки беззубки (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -15808,7 +16207,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_epiteliy_kyshky_bezzubkya_40",
-    "name_ua": "епітелій кишки беззубкиA (х40)",
+    "name_ua": "Багаторядний війчастий епітелій",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -15818,11 +16217,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "багаторядний війчастий епітелій",
       "епітелій кишки беззубкиa",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "епітелій кишки беззубкиa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -15877,7 +16278,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_zubnyy_epitelialnyy_orhan_4",
-    "name_ua": "зубний епітеліальний орган (х4)",
+    "name_ua": "Зубний епітеліальний орган",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "grabovyi",
@@ -15891,7 +16292,8 @@ const SLIDES_DB = [
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "зубний епітеліальний орган (х4)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -15946,7 +16348,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kompleks_holdzhi_40",
-    "name_ua": "комплекс Гольджі (х40)",
+    "name_ua": "Комплекс Гольджі",
     "name_lat": "Complexus golgiensis in neurocytis",
     "name_en": "Golgi complex in spinal ganglion neurons",
     "source": "grabovyi",
@@ -15960,7 +16362,8 @@ const SLIDES_DB = [
       "пластинчастий комплекс гольджі в нейроцитах",
       "complexus golgiensis in neurocytis",
       "golgi complex in spinal ganglion neurons",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "комплекс гольджі (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Сітчасті чорні нитки комплексу Гольджі біля ядра",
@@ -16015,7 +16418,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kompleks_holdzhia_20",
-    "name_ua": "комплекс ГольджіA (х20)",
+    "name_ua": "Комплекс Гольджі",
     "name_lat": "Complexus golgiensis in neurocytis",
     "name_en": "Golgi complex in spinal ganglion neurons",
     "source": "grabovyi",
@@ -16025,11 +16428,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "комплекс гольджі",
       "комплекс гольджіa",
       "пластинчастий комплекс гольджі в нейроцитах",
       "complexus golgiensis in neurocytis",
       "golgi complex in spinal ganglion neurons",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "комплекс гольджіa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Сітчасті чорні нитки комплексу Гольджі біля ядра",
@@ -16084,7 +16489,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_kompleks_holdzhia_40",
-    "name_ua": "комплекс ГольджіA (х40)",
+    "name_ua": "Комплекс Гольджі",
     "name_lat": "Complexus golgiensis in neurocytis",
     "name_en": "Golgi complex in spinal ganglion neurons",
     "source": "grabovyi",
@@ -16094,11 +16499,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "комплекс гольджі",
       "комплекс гольджіa",
       "пластинчастий комплекс гольджі в нейроцитах",
       "complexus golgiensis in neurocytis",
       "golgi complex in spinal ganglion neurons",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "комплекс гольджіa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Сітчасті чорні нитки комплексу Гольджі біля ядра",
@@ -16153,7 +16560,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mezoteliy_40",
-    "name_ua": "мезотелій (х40)",
+    "name_ua": "Одношаровий плоский епітелій (мезотелій)",
     "name_lat": "Epithelium simplex squamosum (mesothelium)",
     "name_en": "Simple squamous epithelium (mesothelium)",
     "source": "grabovyi",
@@ -16167,7 +16574,8 @@ const SLIDES_DB = [
       "одношаровий плоский епітелій (мезотелій)",
       "epithelium simplex squamosum (mesothelium)",
       "simple squamous epithelium (mesothelium)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мезотелій (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Звивисті темні межі клітин мезотелію",
@@ -16222,7 +16630,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mezoteliya_40",
-    "name_ua": "мезотелійA (х40)",
+    "name_ua": "Одношаровий плоский епітелій (мезотелій)",
     "name_lat": "Epithelium simplex squamosum (mesothelium)",
     "name_en": "Simple squamous epithelium (mesothelium)",
     "source": "grabovyi",
@@ -16236,7 +16644,8 @@ const SLIDES_DB = [
       "одношаровий плоский епітелій (мезотелій)",
       "epithelium simplex squamosum (mesothelium)",
       "simple squamous epithelium (mesothelium)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мезотелійa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Звивисті темні межі клітин мезотелію",
@@ -16291,7 +16700,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_mezoteliyb_40",
-    "name_ua": "мезотелійB (х40)",
+    "name_ua": "Одношаровий плоский епітелій (мезотелій)",
     "name_lat": "Epithelium simplex squamosum (mesothelium)",
     "name_en": "Simple squamous epithelium (mesothelium)",
     "source": "grabovyi",
@@ -16305,7 +16714,8 @@ const SLIDES_DB = [
       "одношаровий плоский епітелій (мезотелій)",
       "epithelium simplex squamosum (mesothelium)",
       "simple squamous epithelium (mesothelium)",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "мезотелійb (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Звивисті темні межі клітин мезотелію",
@@ -16360,7 +16770,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_sertseva_m_yazova_tkanynaa_40",
-    "name_ua": "серцева м язова тканинаA (х40)",
+    "name_ua": "Серцева м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16370,11 +16780,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "серцева м'язова тканина",
       "серцева м язова тканинаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "серцева м язова тканинаa (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16429,7 +16841,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_skeletna_m_yazova_tkanyna_20",
-    "name_ua": "скелетна м язова тканина (х20)",
+    "name_ua": "Скелетна м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16439,11 +16851,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "скелетна м'язова тканина",
       "скелетна м язова тканина",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "скелетна м язова тканина (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16498,7 +16912,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_skeletna_m_yazova_tkanynaa_20",
-    "name_ua": "скелетна м язова тканинаA (х20)",
+    "name_ua": "Скелетна м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16508,11 +16922,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "скелетна м'язова тканина",
       "скелетна м язова тканинаa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "скелетна м язова тканинаa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16567,7 +16983,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_skeletna_m_yazova_tkanynab_20",
-    "name_ua": "скелетна м язова тканинаB (х20)",
+    "name_ua": "Скелетна м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16577,11 +16993,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "скелетна м'язова тканина",
       "скелетна м язова тканинаb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "скелетна м язова тканинаb (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16636,7 +17054,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_sukhozhyllya_10",
-    "name_ua": "сухожилля (х10)",
+    "name_ua": "сухожилл",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16646,11 +17064,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "сухожилл",
       "сухожилля",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "сухожилля (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16705,7 +17125,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_sukhozhyllyaa_10",
-    "name_ua": "сухожилляA (х10)",
+    "name_ua": "сухожилля",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16715,11 +17135,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "сухожилля",
       "сухожилляa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "сухожилляa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16774,7 +17196,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tiltse_fater_pachinia_20",
-    "name_ua": "тільце Фатер-ПачініA (х20)",
+    "name_ua": "тільц Фате-Пачіні",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16784,11 +17206,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тільц фате-пачіні",
       "тільце фатер-пачініa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тільце фатер-пачініa (х20)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16843,7 +17267,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tiltse_fater_pachinia_10",
-    "name_ua": "тільце Фатер-Пачініa (х10)",
+    "name_ua": "тільц Фате-Пачіні",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16853,11 +17277,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тільц фате-пачіні",
       "тільце фатер-пачініa",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тільце фатер-пачініa (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16912,7 +17338,7 @@ const SLIDES_DB = [
   },
   {
     "id": "g_tiltse_fater_pachinib_10",
-    "name_ua": "тільце Фатер-Пачініb (х10)",
+    "name_ua": "тільц Фате-Пачіні",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "grabovyi",
@@ -16922,11 +17348,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тільц фате-пачіні",
       "тільце фатер-пачініb",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "о.м. грабовий"
+      "о.м. грабовий",
+      "тільце фатер-пачініb (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -16981,7 +17409,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_arteriya_kh400",
-    "name_ua": "Артерія (х400)",
+    "name_ua": "Артерія м'язового типу",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -16991,11 +17419,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "артерія м'язового типу",
       "артерія",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "артерія (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17050,7 +17480,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_atretychnyy_folikul_kh400",
-    "name_ua": "Атретичний фолікул (х400)",
+    "name_ua": "Атретичний фолікул яєчника",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "savosko",
@@ -17060,11 +17490,13 @@ const SLIDES_DB = [
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
+      "атретичний фолікул яєчника",
       "атретичний фолікул",
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "атретичний фолікул (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
@@ -17119,13 +17551,13 @@ const SLIDES_DB = [
   },
   {
     "id": "s_vklyuchennya_hlikohenu_kh1000",
-    "name_ua": "Включення глікогену (х1000)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_hlikohenu_kh1000.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17133,7 +17565,8 @@ const SLIDES_DB = [
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "с.і. савосько"
+      "с.і. савосько",
+      "включення глікогену (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -17188,13 +17621,13 @@ const SLIDES_DB = [
   },
   {
     "id": "s_vklyuchennya_hlikohenu_kh400",
-    "name_ua": "Включення глікогену (х400)",
+    "name_ua": "Включення глікогену",
     "name_lat": "Inclusiones glycogeni in hepatocytis",
     "name_en": "Glycogen inclusions in hepatocytes",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_hlikohenu_kh400.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція) з дозабарвленням гематоксиліном",
+    "stain": "Кармін за Бестом (або ШИК-реакція)",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17202,7 +17635,8 @@ const SLIDES_DB = [
       "включення глікогену в клітинах печінки",
       "inclusiones glycogeni in hepatocytis",
       "glycogen inclusions in hepatocytes",
-      "с.і. савосько"
+      "с.і. савосько",
+      "включення глікогену (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Грудки глікогену малиново-червоного кольору",
@@ -17257,7 +17691,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_vklyuchennya_zhyriv_kh1000",
-    "name_ua": "Включення жирів (х1000)",
+    "name_ua": "Жирові включення",
     "name_lat": "Inclusiones lipidicae",
     "name_en": "Lipid droplets in hepatocytes",
     "source": "savosko",
@@ -17267,11 +17701,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "жирові включення",
       "включення жирів",
       "жирові включення в клітинах печінки",
       "inclusiones lipidicae",
       "lipid droplets in hepatocytes",
-      "с.і. савосько"
+      "с.і. савосько",
+      "включення жирів (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Краплі ліпідів (чорного кольору)",
@@ -17326,7 +17762,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_vklyuchennya_zhyriv_kh400",
-    "name_ua": "Включення жирів (х400)",
+    "name_ua": "Жирові включення",
     "name_lat": "Inclusiones lipidicae",
     "name_en": "Lipid droplets in hepatocytes",
     "source": "savosko",
@@ -17336,11 +17772,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "жирові включення",
       "включення жирів",
       "жирові включення в клітинах печінки",
       "inclusiones lipidicae",
       "lipid droplets in hepatocytes",
-      "с.і. савосько"
+      "с.і. савосько",
+      "включення жирів (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Краплі ліпідів (чорного кольору)",
@@ -17395,7 +17833,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_voloknystyy_khryashch_kh400",
-    "name_ua": "Волокнистий хрящ (х400)",
+    "name_ua": "Волокнистий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -17409,7 +17847,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "волокнистий хрящ (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17464,7 +17903,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_1_kh100",
-    "name_ua": "ГМЦР №1 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17474,11 +17913,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №1",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №1 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17533,7 +17974,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_2_kh100",
-    "name_ua": "ГМЦР №2 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17543,11 +17984,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №2",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №2 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17602,7 +18045,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_3_kh100",
-    "name_ua": "ГМЦР №3 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17612,11 +18055,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №3",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №3 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17671,7 +18116,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_4_kh100",
-    "name_ua": "ГМЦР №4 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17681,11 +18126,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №4",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №4 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17740,7 +18187,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_5_kh100",
-    "name_ua": "ГМЦР №5 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17750,11 +18197,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №5",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №5 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17809,7 +18258,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_6_kh100",
-    "name_ua": "ГМЦР №6 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17819,11 +18268,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №6",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №6 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17878,7 +18329,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_7_kh100",
-    "name_ua": "ГМЦР №7 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17888,11 +18339,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №7",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №7 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -17947,7 +18400,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_8_kh100",
-    "name_ua": "ГМЦР №8 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -17957,11 +18410,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №8",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №8 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -18016,7 +18471,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hmtsr_9_kh100",
-    "name_ua": "ГМЦР №9 (х100)",
+    "name_ua": "Гемомікроциркуляторне русло",
     "name_lat": "Vasocapillaria et microcirculatio sanguinea",
     "name_en": "Microcirculatory bed: arterioles, capillaries, venules",
     "source": "savosko",
@@ -18026,11 +18481,13 @@ const SLIDES_DB = [
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
+      "гемомікроциркуляторне русло",
       "гмцр №9",
       "гемомікроциркуляторне русло (гмцр): артеріоли, капіляри, венули",
       "vasocapillaria et microcirculatio sanguinea",
       "microcirculatory bed: arterioles, capillaries, venules",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гмцр №9 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Просвіт капіляра з ланцюжком еритроцитів або стінка артеріоли",
@@ -18085,7 +18542,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_huba_dytyny_kh10",
-    "name_ua": "Губа дитини (х10)",
+    "name_ua": "Губа дитини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18099,7 +18556,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "губа дитини (х10)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18154,7 +18612,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_huba_dytyny_kh400_1",
-    "name_ua": "Губа дитини (х400)",
+    "name_ua": "Губа дитини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18168,7 +18626,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "губа дитини (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18223,7 +18682,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_huba_dytyny_kh400",
-    "name_ua": "Губа дитини (х400)",
+    "name_ua": "Губа дитини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18237,7 +18696,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "губа дитини (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18292,7 +18752,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hialinovyy_khryashch_kh40",
-    "name_ua": "Гіаліновий хрящ (х40)",
+    "name_ua": "Гіаліновий хрящ",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18306,7 +18766,8 @@ const SLIDES_DB = [
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гіаліновий хрящ (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18361,7 +18822,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hipofiz_kh1000",
-    "name_ua": "Гіпофіз (х1000)",
+    "name_ua": "Гіпофіз",
     "name_lat": "Hypophysis (Glandula pituitaria)",
     "name_en": "Pituitary gland (hypophysis)",
     "source": "savosko",
@@ -18375,7 +18836,8 @@ const SLIDES_DB = [
       "гіпофіз (аденогіпофіз та нейрогіпофіз)",
       "hypophysis (glandula pituitaria)",
       "pituitary gland (hypophysis)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гіпофіз (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тяжі хромофільних клітин у передній частці",
@@ -18430,7 +18892,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_hipofiz_kh40",
-    "name_ua": "Гіпофіз (х40)",
+    "name_ua": "Гіпофіз",
     "name_lat": "Hypophysis (Glandula pituitaria)",
     "name_en": "Pituitary gland (hypophysis)",
     "source": "savosko",
@@ -18444,7 +18906,8 @@ const SLIDES_DB = [
       "гіпофіз (аденогіпофіз та нейрогіпофіз)",
       "hypophysis (glandula pituitaria)",
       "pituitary gland (hypophysis)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "гіпофіз (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Тяжі хромофільних клітин у передній частці",
@@ -18499,7 +18962,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dvanadtsyatypala_kyshka_kh400_1",
-    "name_ua": "Дванадцятипала кишка (х400)",
+    "name_ua": "Дванадцятипала кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -18513,7 +18976,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дванадцятипала кишка (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -18568,7 +19032,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dvanadtsyatypala_kyshka_kh400",
-    "name_ua": "Дванадцятипала кишка (х400)",
+    "name_ua": "Дванадцятипала кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -18582,7 +19046,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дванадцятипала кишка (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -18637,7 +19102,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dno_shdunka_kh1000",
-    "name_ua": "Дно шдунка (х1000)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18647,11 +19112,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шдунка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дно шдунка (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18706,7 +19173,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dno_shdunka_kh200_1",
-    "name_ua": "Дно шдунка (х200)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18716,11 +19183,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шдунка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дно шдунка (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18775,7 +19244,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dno_shdunka_kh200_2",
-    "name_ua": "Дно шдунка (х200)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18785,11 +19254,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шдунка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дно шдунка (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18844,7 +19315,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dno_shdunka_kh200_3",
-    "name_ua": "Дно шдунка (х200)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18854,11 +19325,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шдунка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дно шдунка (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18913,7 +19386,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_dno_shdunka_kh40",
-    "name_ua": "Дно шдунка (х40)",
+    "name_ua": "Дно шлунку",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -18923,11 +19396,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "дно шлунку",
       "дно шдунка",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "дно шдунка (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -18982,7 +19457,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_embriolohiya_1_1_kh100",
-    "name_ua": "Ембріологія 1.1 (х100)",
+    "name_ua": "Ембріогенез зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "savosko",
@@ -18992,11 +19467,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "ембріогенез зародка",
       "ембріологія 1.1",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ембріологія 1.1 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -19051,7 +19528,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_embriolohiya_1_2_kh100",
-    "name_ua": "Ембріологія 1.2 (х100)",
+    "name_ua": "Ембріогенез зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "savosko",
@@ -19061,11 +19538,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "ембріогенез зародка",
       "ембріологія 1.2",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ембріологія 1.2 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -19120,7 +19599,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_embriolohiya_1_3_kh100",
-    "name_ua": "Ембріологія 1.3 (х100)",
+    "name_ua": "Ембріогенез зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "savosko",
@@ -19130,11 +19609,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "ембріогенез зародка",
       "ембріологія 1.3",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ембріологія 1.3 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -19189,7 +19670,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_embriolohiya_1_4_kh100",
-    "name_ua": "Ембріологія 1.4 (х100)",
+    "name_ua": "Ембріогенез зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "savosko",
@@ -19199,11 +19680,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "ембріогенез зародка",
       "ембріологія 1.4",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ембріологія 1.4 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -19258,7 +19741,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_embriolohiya_1_5_kh100",
-    "name_ua": "Ембріологія 1.5 (х100)",
+    "name_ua": "Ембріогенез зародка",
     "name_lat": "Embryogenesis: organa axialia",
     "name_en": "Embryogenesis: axial organs of the embryo",
     "source": "savosko",
@@ -19268,11 +19751,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "ембріогенез зародка",
       "ембріологія 1.5",
       "ембріогенез: осьові органи зародка",
       "embryogenesis: organa axialia",
       "embryogenesis: axial organs of the embryo",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ембріологія 1.5 (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Нервова трубка або хорда у центрі осьового комплексу",
@@ -19327,7 +19812,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_endometriy_matky_kh1000",
-    "name_ua": "Ендометрій матки (х1000)",
+    "name_ua": "Ендометрій матки",
     "name_lat": "Uterus et tuba uterina",
     "name_en": "Uterus and fallopian tube",
     "source": "savosko",
@@ -19341,7 +19826,8 @@ const SLIDES_DB = [
       "матка та маткова труба (ендометрій, міометрій)",
       "uterus et tuba uterina",
       "uterus and fallopian tube",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ендометрій матки (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Слизова оболонка (ендометрій) з матковими залозами або міометрій",
@@ -19396,7 +19882,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_epiteliy_viychastyy_kh1000",
-    "name_ua": "Епітелій війчастий (х1000)",
+    "name_ua": "Багаторядний війчастий епітелій",
     "name_lat": "Epithelium pseudostratificatum ciliatum",
     "name_en": "Pseudostratified ciliated columnar epithelium",
     "source": "savosko",
@@ -19406,11 +19892,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "багаторядний війчастий епітелій",
       "епітелій війчастий",
       "одношаровий багаторядний війчастий епітелій",
       "epithelium pseudostratificatum ciliatum",
       "pseudostratified ciliated columnar epithelium",
-      "с.і. савосько"
+      "с.і. савосько",
+      "епітелій війчастий (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Війки на апікальній поверхні циліндричних клітин",
@@ -19465,7 +19953,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_epiteliy_ploskyy_kh1000",
-    "name_ua": "Епітелій плоский (х1000)",
+    "name_ua": "Одношаровий плоский епітелій (мезотелій)",
     "name_lat": "Epithelium simplex squamosum (mesothelium)",
     "name_en": "Simple squamous epithelium (mesothelium)",
     "source": "savosko",
@@ -19479,7 +19967,8 @@ const SLIDES_DB = [
       "одношаровий плоский епітелій (мезотелій)",
       "epithelium simplex squamosum (mesothelium)",
       "simple squamous epithelium (mesothelium)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "епітелій плоский (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Звивисті темні межі клітин мезотелію",
@@ -19534,21 +20023,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_krov_amfibiy_kh1000",
-    "name_ua": "Кров амфібій (х1000)",
+    "name_ua": "Кров амфібії",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_krov_amfibiy_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров амфібії",
       "кров амфібій",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кров амфібій (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19603,21 +20094,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_krov_amfibiy_kh40",
-    "name_ua": "Кров амфібій (х40)",
+    "name_ua": "Кров амфібії",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_krov_amfibiy_kh40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров амфібії",
       "кров амфібій",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кров амфібій (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19672,21 +20165,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_krov_lyudyny_mazok_leykomasy_kh1000",
-    "name_ua": "Кров людини (мазок лейкомаси) (х1000)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_krov_lyudyny_mazok_leykomasy_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров людини (мазок лейкомаси)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кров людини (мазок лейкомаси) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19741,21 +20236,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_krov_lyudyny_mazok_kh1000",
-    "name_ua": "Кров людини (мазок) (х1000)",
+    "name_ua": "Кров людини",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_krov_lyudyny_mazok_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "За Романовським-Гімзою",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кров людини",
       "кров людини (мазок)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кров людини (мазок) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19810,7 +20307,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_kistkova_tkanyna_plastynchata_kh200",
-    "name_ua": "Кісткова тканина (пластинчата) (х200)",
+    "name_ua": "Кістков тканин (пластинчат)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -19820,11 +20317,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кістков тканин (пластинчат)",
       "кісткова тканина (пластинчата)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кісткова тканина (пластинчата) (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19879,7 +20378,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_kistkova_tkanyna_plastynchata_kh40",
-    "name_ua": "Кісткова тканина (пластинчата) (х40)",
+    "name_ua": "Кістков тканин (пластинчат)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -19889,11 +20388,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кістков тканин (пластинчат)",
       "кісткова тканина (пластинчата)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кісткова тканина (пластинчата) (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -19948,7 +20449,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_kistkova_tkanyna_plastynchata_osteon_pozdovzhno_zrizanyy_kh200",
-    "name_ua": "Кісткова тканина (пластинчата остеон поздовжньо зрізаний) (х200)",
+    "name_ua": "Кістков тканин (пластинчат остео поздовжнь зрізани)",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -19958,11 +20459,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "кістков тканин (пластинчат остео поздовжнь зрізани)",
       "кісткова тканина (пластинчата остеон поздовжньо зрізаний)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "кісткова тканина (пластинчата остеон поздовжньо зрізаний) (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -20017,7 +20520,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_lystovydni_sosochky_yazyka_kh40",
-    "name_ua": "Листовидні сосочки язика (х40)",
+    "name_ua": "Листоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -20027,11 +20530,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "листоподібні сосочки язика",
       "листовидні сосочки язика",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "листовидні сосочки язика (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -20086,7 +20591,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_lystovydni_sosochky_yazyka_kh400",
-    "name_ua": "Листовидні сосочки язика (х400)",
+    "name_ua": "Листоподібні сосочки язика",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -20096,11 +20601,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "листоподібні сосочки язика",
       "листовидні сосочки язика",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "листовидні сосочки язика (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -20155,7 +20662,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_limfatychnyy_vuzol_kh100",
-    "name_ua": "Лімфатичний вузол (х100)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "savosko",
@@ -20169,7 +20676,8 @@ const SLIDES_DB = [
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "лімфатичний вузол (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -20224,7 +20732,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_limfatychnyy_vuzol_kh40",
-    "name_ua": "Лімфатичний вузол (х40)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "savosko",
@@ -20238,7 +20746,8 @@ const SLIDES_DB = [
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "лімфатичний вузол (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -20293,7 +20802,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_limfatychnyy_vuzol_kh400",
-    "name_ua": "Лімфатичний вузол (х400)",
+    "name_ua": "Лімфатичний вузол",
     "name_lat": "Nodus lymphaticus",
     "name_en": "Lymph node (cortex and medulla)",
     "source": "savosko",
@@ -20307,7 +20816,8 @@ const SLIDES_DB = [
       "лімфатичний вузол (кіркова та мозкова речовина)",
       "nodus lymphaticus",
       "lymph node (cortex and medulla)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "лімфатичний вузол (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Світлий реактивний (гермінативний) центр лімфоїдного фолікула",
@@ -20362,7 +20872,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_matka_kh40",
-    "name_ua": "Матка (х40)",
+    "name_ua": "Матка",
     "name_lat": "Uterus et tuba uterina",
     "name_en": "Uterus and fallopian tube",
     "source": "savosko",
@@ -20376,7 +20886,8 @@ const SLIDES_DB = [
       "матка та маткова труба (ендометрій, міометрій)",
       "uterus et tuba uterina",
       "uterus and fallopian tube",
-      "с.і. савосько"
+      "с.і. савосько",
+      "матка (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Слизова оболонка (ендометрій) з матковими залозами або міометрій",
@@ -20431,7 +20942,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_korin_tsybli_kh1000_1",
-    "name_ua": "Мітоз(корінь циблі) (х1000)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20441,11 +20952,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз(корінь циблі)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(корінь циблі) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20500,7 +21013,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_korin_tsybli_kh1000_2",
-    "name_ua": "Мітоз(корінь циблі) (х1000)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20510,11 +21023,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз(корінь циблі)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(корінь циблі) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20569,7 +21084,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_korin_tsybli_kh1000_3",
-    "name_ua": "Мітоз(корінь циблі) (х1000)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20579,11 +21094,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз(корінь циблі)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(корінь циблі) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20638,7 +21155,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_korin_tsybli_kh1000_4",
-    "name_ua": "Мітоз(корінь циблі) (х1000)",
+    "name_ua": "Мітоз",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20648,11 +21165,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз",
       "мітоз(корінь циблі)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(корінь циблі) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20707,7 +21226,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_reheneratsiya_pechinky_kh1000_1",
-    "name_ua": "Мітоз(регенерація печінки) (х1000)",
+    "name_ua": "Мітоз (регенерація печінки)",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20717,11 +21236,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз (регенерація печінки)",
       "мітоз(регенерація печінки)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(регенерація печінки) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20776,7 +21297,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_reheneratsiya_pechinky_kh1000_2",
-    "name_ua": "Мітоз(регенерація печінки) (х1000)",
+    "name_ua": "Мітоз (регенерація печінки)",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20786,11 +21307,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз (регенерація печінки)",
       "мітоз(регенерація печінки)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(регенерація печінки) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20845,7 +21368,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_mitoz_reheneratsiya_pechinky_kh1000_3",
-    "name_ua": "Мітоз(регенерація печінки) (х1000)",
+    "name_ua": "Мітоз (регенерація печінки)",
     "name_lat": "Mitosis cellularis",
     "name_en": "Cell mitosis (mitotic phases)",
     "source": "savosko",
@@ -20855,11 +21378,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "мітоз (регенерація печінки)",
       "мітоз(регенерація печінки)",
       "мітоз клітин (фази мітотичного поділу)",
       "mitosis cellularis",
       "cell mitosis (mitotic phases)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мітоз(регенерація печінки) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Хромосоми у метафазній / анафазній пластинці",
@@ -20914,7 +21439,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_miyelinove_nervove_volokno_u_peryferiynomu_nervi_kh1000",
-    "name_ua": "Мієлінове нервове волокно у периферійному нерві (х1000)",
+    "name_ua": "Мієлінове нервове волокно",
     "name_lat": "Neurofibrae myelinisatae",
     "name_en": "Myelinated nerve fibers",
     "source": "savosko",
@@ -20924,11 +21449,13 @@ const SLIDES_DB = [
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
+      "мієлінове нервове волокно",
       "мієлінове нервове волокно у периферійному нерві",
       "мієлінові та безмієлінові нервові волокна",
       "neurofibrae myelinisatae",
       "myelinated nerve fibers",
-      "с.і. савосько"
+      "с.і. савосько",
+      "мієлінове нервове волокно у периферійному нерві (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Вузловий перехват Ранв'є (звуження мієлінової оболонки)",
@@ -20983,21 +21510,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_neyron_multypolyarnyy_neyrofilamenty_kh400",
-    "name_ua": "Нейрон, мультиполярний, нейрофіламенти (х400)",
+    "name_ua": "Мультиполярний нейрон",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_neyron_multypolyarnyy_neyrofilamenty_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "мультиполярний нейрон",
       "нейрон, мультиполярний, нейрофіламенти",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "нейрон, мультиполярний, нейрофіламенти (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -21052,7 +21581,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_osteohenez_u_mezenkhimi_kh400",
-    "name_ua": "Остеогенез у мезенхімі (х400)",
+    "name_ua": "Остеогенез",
     "name_lat": "Osteogenesis (ossificatio)",
     "name_en": "Osteogenesis (bone tissue development)",
     "source": "savosko",
@@ -21062,11 +21591,13 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
+      "остеогенез",
       "остеогенез у мезенхімі",
       "остеогенез (розвиток кісткової тканини)",
       "osteogenesis (ossificatio)",
       "osteogenesis (bone tissue development)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "остеогенез у мезенхімі (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Остеобласти на поверхні новоутвореної кісткової трабекули",
@@ -21121,7 +21652,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_perekhid_stravokhodu_u_shlunok_kh100",
-    "name_ua": "Перехід стравоходу у шлунок (х100)",
+    "name_ua": "Перехід стравоходу в шлунок",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "savosko",
@@ -21131,11 +21662,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "перехід стравоходу в шлунок",
       "перехід стравоходу у шлунок",
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "с.і. савосько"
+      "с.і. савосько",
+      "перехід стравоходу у шлунок (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -21190,7 +21723,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_poperechno_posmuhovana_m_yazova_tkanyna_m_yazove_volokno_kh1000",
-    "name_ua": "Поперечно-посмугована м язова тканина (м язове волокно) (х1000)",
+    "name_ua": "Скелетна м'язова тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -21200,11 +21733,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "скелетна м'язова тканина",
       "поперечно-посмугована м язова тканина (м язове волокно)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "поперечно-посмугована м язова тканина (м язове волокно) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -21259,7 +21794,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_pihmentni_klityny_shkiry_puholovka_kh1000_1",
-    "name_ua": "Пігментні клітини шкіри пуголовка (х1000)",
+    "name_ua": "Пігментні клітини",
     "name_lat": "Melanocyti cutis",
     "name_en": "Pigment cells (melanocytes)",
     "source": "savosko",
@@ -21269,11 +21804,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "пігментні клітини",
       "пігментні клітини шкіри пуголовка",
       "пігментні клітини шкіри (меланоцити)",
       "melanocyti cutis",
       "pigment cells (melanocytes)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "пігментні клітини шкіри пуголовка (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Зірчасте тіло меланоцита з темно-коричневими гранулами",
@@ -21328,7 +21865,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_pihmentni_klityny_shkiry_puholovka_kh1000",
-    "name_ua": "Пігментні клітини шкіри пуголовка (х1000)",
+    "name_ua": "Пігментні клітини",
     "name_lat": "Melanocyti cutis",
     "name_en": "Pigment cells (melanocytes)",
     "source": "savosko",
@@ -21338,11 +21875,13 @@ const SLIDES_DB = [
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
+      "пігментні клітини",
       "пігментні клітини шкіри пуголовка",
       "пігментні клітини шкіри (меланоцити)",
       "melanocyti cutis",
       "pigment cells (melanocytes)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "пігментні клітини шкіри пуголовка (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Зірчасте тіло меланоцита з темно-коричневими гранулами",
@@ -21397,16 +21936,17 @@ const SLIDES_DB = [
   },
   {
     "id": "s_retykulyarna_tkanyna_limfatychnoho_vuzla_kh1000",
-    "name_ua": "Ретикулярна тканина лімфатичного вузла х1000.",
+    "name_ua": "Ретикулярна тканина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_retykulyarna_tkanyna_limfatychnoho_vuzla_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "ретикулярна тканина",
       "ретикулярна тканина лімфатичного вузла х1000.",
       "гістологічний препарат",
       "praeparatum histologicum",
@@ -21466,7 +22006,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_rozvytok_zuba_kh100_1",
-    "name_ua": "Розвиток зуба (х100)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
@@ -21480,7 +22020,8 @@ const SLIDES_DB = [
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "розвиток зуба (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -21535,7 +22076,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_rozvytok_zuba_kh40",
-    "name_ua": "Розвиток зуба (х40)",
+    "name_ua": "Розвиток зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
@@ -21549,7 +22090,8 @@ const SLIDES_DB = [
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "розвиток зуба (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -21604,21 +22146,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh100",
-    "name_ua": "Рухове нервове закінчення у скелетному м язі (х100)",
+    "name_ua": "Рухове нервове закінчення",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh100.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "рухове нервове закінчення",
       "рухове нервове закінчення у скелетному м язі",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "рухове нервове закінчення у скелетному м язі (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -21673,21 +22217,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh400",
-    "name_ua": "Рухове нервове закінчення у скелетному м язі (х400)",
+    "name_ua": "Рухове нервове закінчення",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Імпрегнація азотнокислим сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "рухове нервове закінчення",
       "рухове нервове закінчення у скелетному м язі",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "рухове нервове закінчення у скелетному м язі (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -21742,7 +22288,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_stravokhid_kh200",
-    "name_ua": "Стравохід (х200)",
+    "name_ua": "Стравохід",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "savosko",
@@ -21756,7 +22302,8 @@ const SLIDES_DB = [
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "с.і. савосько"
+      "с.і. савосько",
+      "стравохід (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -21811,7 +22358,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_stravokhid_kh40",
-    "name_ua": "Стравохід (х40)",
+    "name_ua": "Стравохід",
     "name_lat": "Oesophagus",
     "name_en": "Esophagus",
     "source": "savosko",
@@ -21825,7 +22372,8 @@ const SLIDES_DB = [
       "стравохід (слизова оболонка та власні залози)",
       "oesophagus",
       "esophagus",
-      "с.і. савосько"
+      "с.і. савосько",
+      "стравохід (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Багатошаровий плоский незроговілий епітелій стравоходу",
@@ -21880,7 +22428,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_sukhozhylok_kh100",
-    "name_ua": "Сухожилок (х100)",
+    "name_ua": "Сухожилок",
     "name_lat": "Tendo (textus connectivus regularis)",
     "name_en": "Tendon (dense regular connective tissue)",
     "source": "savosko",
@@ -21894,7 +22442,8 @@ const SLIDES_DB = [
       "сухожилок (щільна оформлена сполучна тканина)",
       "tendo (textus connectivus regularis)",
       "tendon (dense regular connective tissue)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "сухожилок (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -21949,7 +22498,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_sukhozhylok_kh200_1",
-    "name_ua": "Сухожилок (х200)",
+    "name_ua": "Сухожилок",
     "name_lat": "Tendo (textus connectivus regularis)",
     "name_en": "Tendon (dense regular connective tissue)",
     "source": "savosko",
@@ -21963,7 +22512,8 @@ const SLIDES_DB = [
       "сухожилок (щільна оформлена сполучна тканина)",
       "tendo (textus connectivus regularis)",
       "tendon (dense regular connective tissue)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "сухожилок (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22018,7 +22568,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_sukhozhylok_kh200",
-    "name_ua": "Сухожилок (х200)",
+    "name_ua": "Сухожилок",
     "name_lat": "Tendo (textus connectivus regularis)",
     "name_en": "Tendon (dense regular connective tissue)",
     "source": "savosko",
@@ -22032,7 +22582,8 @@ const SLIDES_DB = [
       "сухожилок (щільна оформлена сполучна тканина)",
       "tendo (textus connectivus regularis)",
       "tendon (dense regular connective tissue)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "сухожилок (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22087,7 +22638,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tovsta_kyshka_limfatychnyy_folikul_kh40",
-    "name_ua": "Товста кишка (лімфатичний фолікул) (х40)",
+    "name_ua": "Товста кишка",
     "name_lat": "Intestinum crassum",
     "name_en": "Large intestine (crypts and goblet cells)",
     "source": "savosko",
@@ -22097,11 +22648,13 @@ const SLIDES_DB = [
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "товста кишка",
       "товста кишка (лімфатичний фолікул)",
       "товста кишка (глибокі крипти та келихоподібні клітини)",
       "intestinum crassum",
       "large intestine (crypts and goblet cells)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "товста кишка (лімфатичний фолікул) (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Численні світлі келихоподібні клітини у криптах",
@@ -22156,7 +22709,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tovsta_kyshka_kh40",
-    "name_ua": "Товста кишка (х40)",
+    "name_ua": "Товста кишка",
     "name_lat": "Intestinum crassum",
     "name_en": "Large intestine (crypts and goblet cells)",
     "source": "savosko",
@@ -22170,7 +22723,8 @@ const SLIDES_DB = [
       "товста кишка (глибокі крипти та келихоподібні клітини)",
       "intestinum crassum",
       "large intestine (crypts and goblet cells)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "товста кишка (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Численні світлі келихоподібні клітини у криптах",
@@ -22225,7 +22779,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tovsta_kyshka_kh400",
-    "name_ua": "Товста кишка (х400)",
+    "name_ua": "Товста кишка",
     "name_lat": "Intestinum crassum",
     "name_en": "Large intestine (crypts and goblet cells)",
     "source": "savosko",
@@ -22239,7 +22793,8 @@ const SLIDES_DB = [
       "товста кишка (глибокі крипти та келихоподібні клітини)",
       "intestinum crassum",
       "large intestine (crypts and goblet cells)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "товста кишка (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Численні світлі келихоподібні клітини у криптах",
@@ -22294,7 +22849,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tonka_kyshka_kh100",
-    "name_ua": "Тонка кишка (х100)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -22308,7 +22863,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "тонка кишка (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -22363,7 +22919,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tonka_kyshka_kh200",
-    "name_ua": "Тонка кишка (х200)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -22377,7 +22933,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "тонка кишка (х200)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -22432,7 +22989,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tonka_kyshka_kh40",
-    "name_ua": "Тонка кишка (х40)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -22446,7 +23003,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "тонка кишка (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -22501,7 +23059,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tonka_kyshka_kh400",
-    "name_ua": "Тонка кишка (х400)",
+    "name_ua": "Тонка кишка",
     "name_lat": "Intestinum tenue",
     "name_en": "Small intestine (villi and crypts)",
     "source": "savosko",
@@ -22515,7 +23073,8 @@ const SLIDES_DB = [
       "тонка кишка (кишкові ворсинки та крипти)",
       "intestinum tenue",
       "small intestine (villi and crypts)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "тонка кишка (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ворсинки слизової оболонки з облямівковими ентероцитами",
@@ -22570,7 +23129,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_tiltse_fatter_pachchini_shkira_lyudyny_kh100",
-    "name_ua": "Тільце Фаттер-Паччіні (шкіра людини) (х100)",
+    "name_ua": "Тільце Фатер-Пачіні",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22580,11 +23139,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тільце фатер-пачіні",
       "тільце фаттер-паччіні (шкіра людини)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "тільце фаттер-паччіні (шкіра людини) (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22639,7 +23200,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_tonka_shkira_kh1000",
-    "name_ua": "Шкіра (тонка шкіра) (х1000)",
+    "name_ua": "Тонка шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22649,11 +23210,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тонка шкіра",
       "шкіра (тонка шкіра)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра (тонка шкіра) (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22708,7 +23271,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_lyudyny_dilyanka_z_volossyam_kh100",
-    "name_ua": "Шкіра людини (ділянка з волоссям) (х100)",
+    "name_ua": "Тонка шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22718,11 +23281,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тонка шкіра",
       "шкіра людини (ділянка з волоссям)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра людини (ділянка з волоссям) (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22777,7 +23342,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_lyudyny_tonka_shkira_kh100",
-    "name_ua": "Шкіра людини (тонка шкіра) (х100)",
+    "name_ua": "Тонка шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22787,11 +23352,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "тонка шкіра",
       "шкіра людини (тонка шкіра)",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра людини (тонка шкіра) (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22846,7 +23413,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_lyudyny_volosyana_tsybulyka_kh400",
-    "name_ua": "Шкіра людини волосяна цибулика (х400)",
+    "name_ua": "Волосяна цибулина",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22856,11 +23423,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "волосяна цибулина",
       "шкіра людини волосяна цибулика",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра людини волосяна цибулика (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22915,7 +23484,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_lyudyny_potova_zaloza_kh400",
-    "name_ua": "Шкіра людини потова залоза (х400)",
+    "name_ua": "Потова залоза шкіри",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22925,11 +23494,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "потова залоза шкіри",
       "шкіра людини потова залоза",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра людини потова залоза (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -22984,7 +23555,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_lyudyny_salna_zaloza_kh400",
-    "name_ua": "Шкіра людини сальна залоза (х400)",
+    "name_ua": "Сальна залоза шкіри",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -22994,11 +23565,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "сальна залоза шкіри",
       "шкіра людини сальна залоза",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра людини сальна залоза (х400)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -23053,7 +23626,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_paltsya_lyudyny_kh100",
-    "name_ua": "Шкіра пальця людини (х100)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -23063,11 +23636,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людини",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра пальця людини (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -23122,7 +23697,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_paltsya_lyudyny_kh1000_1",
-    "name_ua": "Шкіра пальця людини (х1000)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -23132,11 +23707,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людини",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра пальця людини (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -23191,7 +23768,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shkira_paltsya_lyudyny_kh1000",
-    "name_ua": "Шкіра пальця людини (х1000)",
+    "name_ua": "Товста шкіра",
     "name_lat": "Praeparatum histologicum",
     "name_en": "Histological specimen",
     "source": "savosko",
@@ -23201,11 +23778,13 @@ const SLIDES_DB = [
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
+      "товста шкіра",
       "шкіра пальця людини",
       "гістологічний препарат",
       "praeparatum histologicum",
       "histological specimen",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шкіра пальця людини (х1000)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -23260,21 +23839,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shlif_korenya_zuba_pozdovzhniy_tsement_kh100",
-    "name_ua": "Шліф кореня зуба(поздовжній, цемент) (х100)",
+    "name_ua": "Шліф кореня зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_korenya_zuba_pozdovzhniy_tsement_kh100.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Незабарвлений шліф",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "шліф кореня зуба",
       "шліф кореня зуба(поздовжній, цемент)",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шліф кореня зуба(поздовжній, цемент) (х100)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -23329,21 +23910,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shlif_korenya_zuba_poperechnyy_kh40",
-    "name_ua": "Шліф кореня зуба(поперечний) (х40)",
+    "name_ua": "Шліф кореня зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_korenya_zuba_poperechnyy_kh40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Незабарвлений шліф",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "шліф кореня зуба",
       "шліф кореня зуба(поперечний)",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шліф кореня зуба(поперечний) (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -23398,21 +23981,23 @@ const SLIDES_DB = [
   },
   {
     "id": "s_shlif_koronky_zuba_emal_dentyn_kh40",
-    "name_ua": "Шліф коронки зуба (емаль,дентин) (х40)",
+    "name_ua": "Шліф коронки зуба",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_koronky_zuba_emal_dentyn_kh40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Незабарвлений шліф",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
+      "шліф коронки зуба",
       "шліф коронки зуба (емаль,дентин)",
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "шліф коронки зуба (емаль,дентин) (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -23467,7 +24052,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_yasna_kh40",
-    "name_ua": "Ясна (х40)",
+    "name_ua": "Ясна",
     "name_lat": "Dens (histogenesis dentis)",
     "name_en": "Tooth anatomy and odontogenesis",
     "source": "savosko",
@@ -23481,7 +24066,8 @@ const SLIDES_DB = [
       "анатомія та гістогенез зуба (емаль, дентин, пульпа)",
       "dens (histogenesis dentis)",
       "tooth anatomy and odontogenesis",
-      "с.і. савосько"
+      "с.і. савосько",
+      "ясна (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Дентинні канальці або шар одонтобластів пульпи",
@@ -23536,7 +24122,7 @@ const SLIDES_DB = [
   },
   {
     "id": "s_yayechnyk_kh40",
-    "name_ua": "Яєчник (х40)",
+    "name_ua": "Яєчник",
     "name_lat": "Ovarium (folliculogenesis)",
     "name_en": "Ovary (follicular development)",
     "source": "savosko",
@@ -23550,7 +24136,8 @@ const SLIDES_DB = [
       "яєчник (розвиток фолікулів та оогенез)",
       "ovarium (folliculogenesis)",
       "ovary (follicular development)",
-      "с.і. савосько"
+      "с.і. савосько",
+      "яєчник (х40)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Ооцит усередині фолікула або фолікулярні клітини зернистого шару",
