@@ -7364,14 +7364,14 @@ const SLIDES_DB = [
   {
     "id": "g_neposmuhovana_hladka_m_yazova_tkanyna_20",
     "name_ua": "Гладка м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis nonstriatus",
+    "name_en": "Smooth muscle tissue",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neposmuhovana_hladka_m_yazova_tkanyna_20.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "гладка м'язова тканина",
       "непосмугована (гладка) м язова тканина",
@@ -13304,14 +13304,14 @@ const SLIDES_DB = [
   {
     "id": "g_stinka_sertsya_10",
     "name_ua": "Стінка серця",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Paries cordis (endocardium, myocardium)",
+    "name_en": "Wall of the heart (Purkinje fibers)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_stinka_sertsya_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "cardiovascular",
+    "system_ua": "Серцево-судинна система",
     "synonyms": [
       "стінка серця",
       "гістологічний препарат",
@@ -13374,14 +13374,14 @@ const SLIDES_DB = [
   {
     "id": "g_stinka_sertsyaa_10",
     "name_ua": "Стінка серця",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Paries cordis (endocardium, myocardium)",
+    "name_en": "Wall of the heart (Purkinje fibers)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_stinka_sertsyaa_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "cardiovascular",
+    "system_ua": "Серцево-судинна система",
     "synonyms": [
       "стінка серця",
       "стінка серцяa",
@@ -16762,14 +16762,14 @@ const SLIDES_DB = [
   {
     "id": "g_sertseva_m_yazova_tkanynaa_40",
     "name_ua": "Серцева м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis striatus cardiacus",
+    "name_en": "Cardiac muscle tissue",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sertseva_m_yazova_tkanynaa_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "stain": "Залізний гематоксилін за Гейденгайном",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "серцева м'язова тканина",
       "серцева м язова тканинаa",
@@ -16823,7 +16823,7 @@ const SLIDES_DB = [
       "Обидва барвники забарвлюють лише колагенові волокна"
     ],
     "correct_idx": 2,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Серцева м'язова тканина</b> забарвлена <b>залізним гематоксиліном за Гейденгайном</b>, що чітко виявляє поперечну посмугованість, центрально розташовані ядра та темні <b>вставні диски</b> між кардіоміоцитами.",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -16833,14 +16833,14 @@ const SLIDES_DB = [
   {
     "id": "g_skeletna_m_yazova_tkanyna_20",
     "name_ua": "Скелетна м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis striatus skeletalis",
+    "name_en": "Skeletal muscle tissue",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanyna_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "stain": "Залізний гематоксилін за Гейденгайном",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "скелетна м'язова тканина",
       "скелетна м язова тканина",
@@ -16894,7 +16894,7 @@ const SLIDES_DB = [
       "Обидва барвники забарвлюють лише колагенові волокна"
     ],
     "correct_idx": 1,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Скелетна м'язова тканина</b> забарвлена <b>залізним гематоксиліном за Гейденгайном</b>, який контрастно виявляє поперечну посмугованість (диски A та I) і периферично розташовані під сарколемою ядра.",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -16904,14 +16904,14 @@ const SLIDES_DB = [
   {
     "id": "g_skeletna_m_yazova_tkanynaa_20",
     "name_ua": "Скелетна м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis striatus skeletalis",
+    "name_en": "Skeletal muscle tissue",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanynaa_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "stain": "Залізний гематоксилін за Гейденгайном",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "скелетна м'язова тканина",
       "скелетна м язова тканинаa",
@@ -16965,7 +16965,7 @@ const SLIDES_DB = [
       "Барвники флуоресціюють в ультрафіолеті"
     ],
     "correct_idx": 2,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Скелетна м'язова тканина</b> забарвлена <b>залізним гематоксиліном за Гейденгайном</b>, який контрастно виявляє поперечну посмугованість (диски A та I) і периферично розташовані під сарколемою ядра.",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -16975,14 +16975,14 @@ const SLIDES_DB = [
   {
     "id": "g_skeletna_m_yazova_tkanynab_20",
     "name_ua": "Скелетна м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis striatus skeletalis",
+    "name_en": "Skeletal muscle tissue",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanynab_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "stain": "Залізний гематоксилін за Гейденгайном",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "скелетна м'язова тканина",
       "скелетна м язова тканинаb",
@@ -17036,7 +17036,7 @@ const SLIDES_DB = [
       "Обидва барвники забарвлюють лише колагенові волокна"
     ],
     "correct_idx": 0,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Скелетна м'язова тканина</b> забарвлена <b>залізним гематоксиліном за Гейденгайном</b>, який контрастно виявляє поперечну посмугованість (диски A та I) і периферично розташовані під сарколемою ядра.",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -17046,22 +17046,24 @@ const SLIDES_DB = [
   {
     "id": "g_sukhozhyllya_10",
     "name_ua": "Сухожилок",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Tendo (textus connectivus regularis)",
+    "name_en": "Tendon (dense regular connective tissue)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllya_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "connective",
+    "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилля",
-      "гістологічний препарат",
-      "praeparatum histologicum",
       "histological specimen",
+      "praeparatum histologicum",
+      "tendo",
+      "tendon",
+      "гістологічний препарат",
       "о.м. грабовий",
-      "сухожилля (х10)"
+      "сухожилля",
+      "сухожилля (х10)",
+      "сухожилок"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17107,7 +17109,7 @@ const SLIDES_DB = [
       "Барвники флуоресціюють в ультрафіолеті"
     ],
     "correct_idx": 1,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Сухожилок</b> побудований зі щільної оформленої сполучної тканини: паралельні пучки колагену I типу чергуються з рядами тендиноцитів (крилатих клітин).",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -17117,22 +17119,25 @@ const SLIDES_DB = [
   {
     "id": "g_sukhozhyllyaa_10",
     "name_ua": "Сухожилок",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Tendo (textus connectivus regularis)",
+    "name_en": "Tendon (dense regular connective tissue)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllyaa_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "connective",
+    "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилляa",
-      "гістологічний препарат",
-      "praeparatum histologicum",
       "histological specimen",
+      "praeparatum histologicum",
+      "tendo",
+      "tendon",
+      "гістологічний препарат",
       "о.м. грабовий",
-      "сухожилляa (х10)"
+      "сухожилля",
+      "сухожилляa",
+      "сухожилляa (х10)",
+      "сухожилок"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17178,7 +17183,7 @@ const SLIDES_DB = [
       "Гематоксилін забарвлює кислі структури (ДНК ядра) в синій колір, а еозин — лужні білки цитоплазми в рожевий"
     ],
     "correct_idx": 3,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Сухожилок</b> побудований зі щільної оформленої сполучної тканини: паралельні пучки колагену I типу чергуються з рядами тендиноцитів (крилатих клітин).",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -21714,14 +21719,14 @@ const SLIDES_DB = [
   {
     "id": "s_poperechno_posmuhovana_m_yazova_tkanyna_m_yazove_volokno_kh1000",
     "name_ua": "Скелетна м'язова тканина",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Textus muscularis striatus skeletalis",
+    "name_en": "Skeletal muscle tissue",
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_poperechno_posmuhovana_m_yazova_tkanyna_m_yazove_volokno_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "stain": "Залізний гематоксилін за Гейденгайном",
+    "system": "muscle",
+    "system_ua": "М'язові тканини",
     "synonyms": [
       "скелетна м'язова тканина",
       "поперечно-посмугована м язова тканина (м язове волокно)",
@@ -21775,7 +21780,7 @@ const SLIDES_DB = [
       "Обидва барвники забарвлюють лише колагенові волокна"
     ],
     "correct_idx": 2,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Скелетна м'язова тканина</b> забарвлена <b>залізним гематоксиліном за Гейденгайном</b>, який контрастно виявляє поперечну посмугованість (диски A та I) і периферично розташовані під сарколемою ядра.",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -22428,12 +22433,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х100)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х100)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22498,12 +22506,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х200)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х200)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22568,12 +22579,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х200)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х200)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",

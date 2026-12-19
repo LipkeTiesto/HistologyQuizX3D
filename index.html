@@ -918,6 +918,16 @@
             }
         }
 
+        function updateStageMetaVisibility(revealInSearch = false) {
+            const hide = (currentMode === 2 && !revealInSearch);
+            const sysEl = document.getElementById('badgeSystem');
+            const stainEl = document.getElementById('badgeStain');
+            const fileNameEl = document.getElementById('slideFileName');
+            if (sysEl) sysEl.style.display = hide ? 'none' : 'inline-flex';
+            if (stainEl) stainEl.style.display = hide ? 'none' : 'inline-flex';
+            if (fileNameEl) fileNameEl.style.display = (currentMode === 2) ? 'none' : 'block';
+        }
+
         // Mode Switching
         function switchMode(modeNum) {
             currentMode = modeNum;
@@ -928,10 +938,7 @@
             const viewport = document.getElementById('viewport');
             viewport.classList.toggle('pointing-mode', modeNum === 3);
 
-            const fileNameEl = document.getElementById('slideFileName');
-            if (fileNameEl) {
-                fileNameEl.style.display = (modeNum === 2) ? 'none' : 'block';
-            }
+            updateStageMetaVisibility(false);
 
             clearMarkers();
             renderModeUI();
@@ -976,7 +983,7 @@
             document.getElementById('badgeSource').innerText = slide.source_label;
             const fileNameEl = document.getElementById('slideFileName');
             fileNameEl.innerText = slide.file.split('/').pop();
-            fileNameEl.style.display = (currentMode === 2) ? 'none' : 'block';
+            updateStageMetaVisibility(false);
 
             resetZoom();
             clearMarkers();
@@ -1030,9 +1037,25 @@
                     <div class="options-stack">${optionsHtml}</div>
                 `;
             } else if (currentMode === 2) {
-                // Mode 2: Search Autocomplete
+                // Mode 2: Search Autocomplete + System/Tissue & Stain Identification
+                const uniqueSystems = [];
+                const seenSys = new Set();
+                SLIDES_DB.forEach(s => {
+                    if (!seenSys.has(s.system)) {
+                        seenSys.add(s.system);
+                        uniqueSystems.push({ value: s.system, label: s.system_ua });
+                    }
+                });
+                uniqueSystems.sort((a, b) => a.label.localeCompare(b.label, 'uk'));
+
+                const uniqueStains = [...new Set(SLIDES_DB.map(s => s.stain))].sort((a, b) => a.localeCompare(b, 'uk'));
+
+                const sysOptionsHtml = uniqueSystems.map(s => `<option value="${s.value}">${s.label}</option>`).join('');
+                const stainOptionsHtml = uniqueStains.map(st => `<option value="${st.replace(/"/g, '&quot;')}">${st}</option>`).join('');
+
                 container.innerHTML = `
-                    <div class="task-prompt-heading">Введіть назву тканини, органа чи патології:</div>
+                    <div class="task-prompt-heading">Ідентифікуйте препарат:</div>
+                    <div style="font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px;">1. Назва тканини / органа</div>
                     <div class="search-box-wrap">
                         <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <circle cx="11" cy="11" r="8"></circle>
@@ -1041,6 +1064,24 @@
                         <input type="text" id="searchInput" class="search-field" placeholder="Почніть вводити: Дно шлунку, Хрящ..." oninput="handleSearchInput(event)" autocomplete="off">
                         <div id="autoDropdown" class="autocomplete-dropdown"></div>
                     </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 14px;">
+                        <div>
+                            <label for="searchSystemSelect" style="display: block; font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px;">2. Тип органа / тканини (система)</label>
+                            <select id="searchSystemSelect" class="select-custom" style="width: 100%; height: 42px; font-size: 13px;">
+                                <option value="">— Оберіть систему / тканину —</option>
+                                ${sysOptionsHtml}
+                            </select>
+                        </div>
+                        <div>
+                            <label for="searchStainSelect" style="display: block; font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px;">3. Забарвлення</label>
+                            <select id="searchStainSelect" class="select-custom" style="width: 100%; height: 42px; font-size: 13px;">
+                                <option value="">— Оберіть забарвлення —</option>
+                                ${stainOptionsHtml}
+                            </select>
+                        </div>
+                    </div>
+
                     <button class="btn-action-primary" onclick="submitSearchName()">
                         <span>Перевірити відповідь</span>
                     </button>
@@ -1117,7 +1158,6 @@
             list.innerHTML = matches.slice(0, 6).map(m => `
                 <div class="autocomplete-row" onclick="selectAutocomplete('${m.name.replace(/'/g, "\\'")}')">
                     <span>${m.name}</span>
-                    <span style="font-size: 11px; color: var(--text-muted);">${m.sys}</span>
                 </div>
             `).join('');
             list.style.display = 'block';
@@ -1131,18 +1171,47 @@
 
         function submitSearchName() {
             const input = document.getElementById('searchInput');
+            const sysSelect = document.getElementById('searchSystemSelect');
+            const stainSelect = document.getElementById('searchStainSelect');
             if (!input) return;
+
             const userVal = input.value.trim().toLowerCase();
+            const userSys = sysSelect ? sysSelect.value : '';
+            const userStain = stainSelect ? stainSelect.value : '';
             const slide = filteredSlides[currentSlideIdx];
 
             const accepted = [slide.name_ua, slide.name_lat, ...(slide.synonyms || [])].map(s => s.toLowerCase());
-            const isCorrect = accepted.some(acc => userVal.includes(acc) || (acc.includes(userVal) && userVal.length >= 3));
+            const nameOk = userVal.length >= 2 && accepted.some(acc => userVal.includes(acc) || (acc.includes(userVal) && userVal.length >= 3));
+            const systemOk = (userSys === slide.system);
+            const stainOk = (userStain === slide.stain);
+
+            const isCorrect = nameOk && systemOk && stainOk;
+            const correctCount = [nameOk, systemOk, stainOk].filter(Boolean).length;
+
+            // Reveal system and stain badges after checking answer
+            updateStageMetaVisibility(true);
+
+            const statusRow = (ok, label, actual) =>
+                `<div style="margin-bottom: 4px;">${ok ? '✅' : '❌'} <b>${label}:</b> ${actual}</div>`;
+
+            const title = isCorrect
+                ? `✓ Ідеально! 3/3 вірно`
+                : `Частково / Помилка (${correctCount}/3 вірно)`;
+
+            const breakdown = `
+                <div style="margin-bottom: 10px;">
+                    ${statusRow(nameOk, 'Препарат', `${slide.name_ua} (<i>${slide.name_lat}</i>)`)}
+                    ${statusRow(systemOk, 'Система / тканина', slide.system_ua)}
+                    ${statusRow(stainOk, 'Забарвлення', slide.stain)}
+                </div>
+                ${slide.explanation}
+            `;
 
             updateScore(isCorrect);
             showExplanation(
                 isCorrect,
-                isCorrect ? `✓ Точно! Це: ${slide.name_ua}` : `✕ Помилка. Правильна назва: ${slide.name_ua}`,
-                `<b>Препарат:</b> ${slide.name_ua} (<i>${slide.name_lat}</i>).<br><b>Забарвлення:</b> ${slide.stain}.<br>${slide.explanation}`,
+                title,
+                breakdown,
                 slide.distractors_explanations
             );
         }
