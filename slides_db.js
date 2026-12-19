@@ -8,7 +8,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_stomach_fundus.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
@@ -75,7 +75,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_stomach_fundus_hp.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
@@ -124,7 +124,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_duodenum.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
@@ -172,7 +172,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_cerebellum.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "nervous",
     "system_ua": "Нервова система",
     "synonyms": [
@@ -243,7 +243,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_cerebrum.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "nervous",
     "system_ua": "Нервова система",
     "synonyms": [
@@ -309,7 +309,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_astrocyte.jpg",
-    "stain": "Імпрегнація сріблом / золотом за Кахалем",
+    "stain": "Імпрегнація сріблом",
     "system": "nervous",
     "system_ua": "Нервова система",
     "synonyms": [
@@ -370,7 +370,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hyaline_cartilage.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "connective",
     "system_ua": "Сполучні та скелетні тканини",
     "synonyms": [
@@ -489,7 +489,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_fibrocartilage.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "connective",
     "system_ua": "Сполучні та скелетні тканини",
     "synonyms": [
@@ -537,7 +537,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_compact_bone.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "connective",
     "system_ua": "Сполучні та скелетні тканини",
     "synonyms": [
@@ -615,7 +615,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletal_muscle.jpg",
-    "stain": "Залізний гематоксилін за Гайденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -680,7 +680,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_cardiac_muscle.jpg",
-    "stain": "Залізний гематоксилін за Гайденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -842,7 +842,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_thymus.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "hematology",
     "system_ua": "Кров та імунні органи",
     "synonyms": [
@@ -903,7 +903,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_spleen.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "hematology",
     "system_ua": "Кров та імунні органи",
     "synonyms": [
@@ -958,7 +958,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_aorta.jpg",
-    "stain": "Орсеїн (або резоцин-фуксин)",
+    "stain": "Орсеїн",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -1006,7 +1006,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_thick_skin.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та шкіра",
     "synonyms": [
@@ -1056,7 +1056,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_lip.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
@@ -1105,7 +1105,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_tooth_development.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система",
     "synonyms": [
@@ -1156,7 +1156,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kidney_cortex.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "urinary",
     "system_ua": "Сечовидільна система",
     "synonyms": [
@@ -1228,7 +1228,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_thyroid.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
@@ -1299,7 +1299,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_testis.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
@@ -1365,7 +1365,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_tertiary_follicle.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "reproductive",
     "system_ua": "Статева система",
     "synonyms": [
@@ -1422,7 +1422,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_izolovani_nervovi_volokna_20.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
@@ -1493,7 +1493,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_izolovani_nervovi_volokna_40.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
@@ -1635,7 +1635,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_arteriya_m_yazovoho_typua_20.jpg",
-    "stain": "Гематоксилін та еозин (або орсеїн)",
+    "stain": "Гематоксилін та еозин",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -1706,7 +1706,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_astrotsyty_velykykh_pivkul_holovnoho_mozku_40.jpg",
-    "stain": "Імпрегнація сріблом / золотом за Кахалем",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -1777,7 +1777,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_astrotsyty_velykykh_pivkul_holovnoho_mozkua_40.jpg",
-    "stain": "Імпрегнація сріблом / золотом за Кахалем",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -1848,7 +1848,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_bila_zhyrova_tkanyna_a_20.jpg",
-    "stain": "Судан III (з дозабарвленням гематоксиліном)",
+    "stain": "Судан III",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -1989,7 +1989,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vena_m_yazovoho_typu_20.jpg",
-    "stain": "Гематоксилін та еозин (або орсеїн)",
+    "stain": "Гематоксилін та еозин",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -2060,7 +2060,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vena_m_yazovoho_typu_a_20.jpg",
-    "stain": "Гематоксилін та еозин (або орсеїн)",
+    "stain": "Гематоксилін та еозин",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -2131,7 +2131,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenu_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2201,7 +2201,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenu_40.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2271,7 +2271,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenua_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2342,7 +2342,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenub_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2413,7 +2413,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenuc_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2484,7 +2484,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_vklyuchennya_hlikohenue_20.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -2555,7 +2555,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_voloknystyy_khryashch_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2625,7 +2625,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_voloknystyy_khryashch_a_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2696,7 +2696,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskab_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2767,7 +2767,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskac_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2838,7 +2838,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_voloknystyy_khryashch_mizhkhrebtsevoho_dyskad_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2909,7 +2909,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hrudna_zaloza_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -2980,7 +2980,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_huba_dytynya_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3051,7 +3051,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_huba_dytynyb_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3122,7 +3122,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hialinovyy_khryashch_rebra_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3193,7 +3193,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hialinovyy_khryashch_rebraa_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3264,7 +3264,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hialinovyy_khryashch_rebraa_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3335,7 +3335,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hipofiz_10.jpg",
-    "stain": "Гематоксилін та еозин (або трихром за Маллорі)",
+    "stain": "Гематоксилін та еозин",
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
@@ -3405,7 +3405,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hipofiz_4.jpg",
-    "stain": "Гематоксилін та еозин (або трихром за Маллорі)",
+    "stain": "Гематоксилін та еозин",
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
@@ -3475,7 +3475,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_histohenez_tkanyn_zuba_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -3546,7 +3546,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_histohenez_tkanyn_zubaa_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -3617,7 +3617,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_histohenez_tkanyn_zubab_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -3688,7 +3688,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -3759,7 +3759,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -3830,7 +3830,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_deheneratsiya_klityn_salnoyi_zalozy_shkiry_a_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -3901,7 +3901,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_dno_shlunku_10a.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -3971,7 +3971,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_dno_shlunku_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4041,7 +4041,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_dno_shlunku_4a.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4252,7 +4252,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlya_40.jpg",
-    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
+    "stain": "Чотирьохокис осмію",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4323,7 +4323,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zhyrovi_vklyuchennya_v_klitynakh_pechinky_aksolotlyaa_40.jpg",
-    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
+    "stain": "Чотирьохокис осмію",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4394,7 +4394,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zahalna_morfolohiya_klityny_40x.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4748,7 +4748,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozku_4.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4819,7 +4819,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozkua_10.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4890,7 +4890,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_velykykh_pivkul_holovnoho_mozkua_4.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -4961,7 +4961,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_mozochka_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -5031,7 +5031,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kora_mozochkaa_10.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -6094,7 +6094,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_lystopodibni_sosochky_yazyka_1_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -6165,7 +6165,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_lystopodibni_sosochky_yazyka_1_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -6730,7 +6730,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mitoz_roslynnykh_klityn_20.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -6801,7 +6801,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mitoz_roslynnykh_klityn_40.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -6872,7 +6872,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mitoz_roslynnykh_klityn_a_40.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -6943,7 +6943,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mitoz_roslynnykh_klityn_b_40.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -7156,7 +7156,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7227,7 +7227,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozku_40.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7298,7 +7298,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neyrofibryly_v_neyrotsytakh_spynnoho_mozkua_40.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7369,7 +7369,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_neposmuhovana_hladka_m_yazova_tkanyna_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -7440,7 +7440,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_nyrka_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7510,7 +7510,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_nyrka_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7580,7 +7580,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_nytkopodibni_ta_hrybopodibni_sosochky_yazyka_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7650,7 +7650,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_nytkopodibni_ta_hrybopodibni_sosochky_yazykaa_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -7721,7 +7721,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_odnosharovyy_kubichnyy_i_tsylindrychnyy_20a.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8004,7 +8004,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_peredmikhurova_zaloza_a_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8075,7 +8075,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_peredmikhurova_zaloza_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8571,7 +8571,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_platsenta_lyudyny_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8641,7 +8641,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_platsenta_lyudyny_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8711,7 +8711,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_platsenta_lyudynya_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8782,7 +8782,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_povika_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -8852,7 +8852,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pozdovzhniy_shlif_zuba_4.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -8923,7 +8923,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pozdovzhniy_shlif_zubaa_4.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -8994,7 +8994,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_4.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9065,7 +9065,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistky_40.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9136,7 +9136,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_10.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9207,7 +9207,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_diafizu_trubchastoyi_kistkya_4.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9632,7 +9632,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_nervovoho_stovbura_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9703,7 +9703,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_poperechnyy_zriz_spynnoho_mozku_4.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -9985,7 +9985,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_prydatok_yayechka_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -10266,7 +10266,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pukhka_voloknysta_spoluchna_tkanyna_10.jpg",
-    "stain": "Залізний гематоксилін (або спеціальне плівкове забарвлення)",
+    "stain": "Залізний гематоксилін",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -10337,7 +10337,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pukhka_voloknysta_spoluchna_tkanyna_20.jpg",
-    "stain": "Залізний гематоксилін (або спеціальне плівкове забарвлення)",
+    "stain": "Залізний гематоксилін",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -10408,7 +10408,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pukhka_voloknysta_spoluchna_tkanyna_40.jpg",
-    "stain": "Залізний гематоксилін (або спеціальне плівкове забарвлення)",
+    "stain": "Залізний гематоксилін",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -10479,7 +10479,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pukhka_voloknysta_spoluchna_tkanynaa_40.jpg",
-    "stain": "Залізний гематоксилін (або спеціальне плівкове забарвлення)",
+    "stain": "Залізний гематоксилін",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -10550,7 +10550,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pihmentni_klityny_shkiry_puholovka_10.jpg",
-    "stain": "Незабарвлений препарат (натуральний пігмент меланін)",
+    "stain": "Незабарвлений препарат",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -10621,7 +10621,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_pihmentni_klityny_shkiry_puholovka_20.jpg",
-    "stain": "Незабарвлений препарат (натуральний пігмент меланін)",
+    "stain": "Незабарвлений препарат",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -11257,7 +11257,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulotsyty_v_krovi_lyudyny_40.jpg",
-    "stain": "Суправітальне забарвлення (брильянтовий крезиловий синій)",
+    "stain": "Суправітальне забарвлення",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11328,7 +11328,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulotsyty_v_krovi_lyudynya_40.jpg",
-    "stain": "Суправітальне забарвлення (брильянтовий крезиловий синій)",
+    "stain": "Суправітальне забарвлення",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11399,7 +11399,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11469,7 +11469,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_a_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11540,7 +11540,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_retykulyarna_tkanyna_b_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11611,7 +11611,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rohivka_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
@@ -11681,7 +11681,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_mezenkhimy_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11752,7 +11752,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_mezenkhimy_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11823,7 +11823,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_mezenkhimya_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11894,7 +11894,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_mezenkhimya_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -11965,7 +11965,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_khryashcha_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12035,7 +12035,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_khryashchaa_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12106,7 +12106,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_khryashchab_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12177,7 +12177,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rozvytok_kistky_na_mistsi_khryashchac_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12248,7 +12248,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazia_20.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12319,7 +12319,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_selezinka_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12389,7 +12389,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_selezinkaa_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12600,7 +12600,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_smakovi_brunky_sosochkiv_yazyka_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12671,7 +12671,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_smakovi_brunky_sosochkiv_yazyka_40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -12742,7 +12742,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_smakovi_brunky_sosochkiv_yazyka_40a.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -13096,7 +13096,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_spiralnyy_kortiyiv_orhan_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -13167,7 +13167,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_spiralnyy_kortiyiv_orhan_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -13309,7 +13309,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_stinka_sertsya_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -13379,7 +13379,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_stinka_sertsyaa_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "cardiovascular",
     "system_ua": "Серцево-судинна система",
     "synonyms": [
@@ -13450,7 +13450,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_tymusa_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14368,7 +14368,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovyna_20.jpg",
-    "stain": "Тіонін (метод Ніссля)",
+    "stain": "Тіонін",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14439,7 +14439,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovyna_40.jpg",
-    "stain": "Тіонін (метод Ніссля)",
+    "stain": "Тіонін",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14510,7 +14510,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovynaa_20.jpg",
-    "stain": "Тіонін (метод Ніссля)",
+    "stain": "Тіонін",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14581,7 +14581,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_khromatofilna_rechovynaa_40.jpg",
-    "stain": "Тіонін (метод Ніссля)",
+    "stain": "Тіонін",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -14933,7 +14933,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_chutlyvyy_hanhliy_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15004,7 +15004,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_z_volosom_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15075,7 +15075,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_z_volosoma_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15146,7 +15146,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_z_volosomb_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15217,7 +15217,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_z_volosomc_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15288,7 +15288,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_paltsya_lyudynya_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15359,7 +15359,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_paltsya_lyudynyb_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15430,7 +15430,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shkira_paltsya_lyudynyc_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -15501,7 +15501,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shlif_korenya_zuba_4.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -15571,7 +15571,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_shlif_korenya_zubaa_4.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -15642,7 +15642,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_yayechko_4.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -16064,7 +16064,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_hanhlyy_40kh.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -16134,7 +16134,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_epiteliy_kyshky_bezzubky_40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -16205,7 +16205,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_epiteliy_kyshky_bezzubkya_40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -16276,7 +16276,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_zubnyy_epitelialnyy_orhan_4.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -16346,7 +16346,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kompleks_holdzhi_40.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -16416,7 +16416,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kompleks_holdzhia_20.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -16487,7 +16487,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_kompleks_holdzhia_40.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -16558,7 +16558,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mezoteliy_40.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом та гематоксилін",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -16627,7 +16627,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mezoteliya_40.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом та гематоксилін",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -16697,7 +16697,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_mezoteliyb_40.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом та гематоксилін",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -16767,7 +16767,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sertseva_m_yazova_tkanynaa_40.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -16838,7 +16838,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanyna_20.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -16909,7 +16909,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanynaa_20.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -16980,7 +16980,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_skeletna_m_yazova_tkanynab_20.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -17051,7 +17051,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllya_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -17124,7 +17124,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllyaa_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
@@ -17198,7 +17198,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_tiltse_fater_pachinia_20.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -17269,7 +17269,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_tiltse_fater_pachinia_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -17340,7 +17340,7 @@ const SLIDES_DB = [
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_tiltse_fater_pachinib_10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -17411,7 +17411,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_arteriya_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -17552,7 +17552,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_hlikohenu_kh1000.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17622,7 +17622,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_hlikohenu_kh400.jpg",
-    "stain": "Кармін за Бестом (або ШИК-реакція)",
+    "stain": "Кармін за Бестом",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17692,7 +17692,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_zhyriv_kh1000.jpg",
-    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
+    "stain": "Чотирьохокис осмію",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17763,7 +17763,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_vklyuchennya_zhyriv_kh400.jpg",
-    "stain": "Чотирьохкис осмію (з дозабарвленням сафраніном)",
+    "stain": "Чотирьохокис осмію",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -17834,7 +17834,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_voloknystyy_khryashch_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -18543,7 +18543,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_huba_dytyny_kh10.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -18613,7 +18613,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_huba_dytyny_kh400_1.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -18683,7 +18683,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_huba_dytyny_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -18753,7 +18753,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_hialinovyy_khryashch_kh40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -18823,7 +18823,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_hipofiz_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (або трихром за Маллорі)",
+    "stain": "Гематоксилін та еозин",
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
@@ -18893,7 +18893,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_hipofiz_kh40.jpg",
-    "stain": "Гематоксилін та еозин (або трихром за Маллорі)",
+    "stain": "Гематоксилін та еозин",
     "system": "endocrine",
     "system_ua": "Ендокринна система",
     "synonyms": [
@@ -19103,7 +19103,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_dno_shdunka_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19174,7 +19174,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_dno_shdunka_kh200_1.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19245,7 +19245,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_dno_shdunka_kh200_2.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19316,7 +19316,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_dno_shdunka_kh200_3.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19387,7 +19387,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_dno_shdunka_kh40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19883,7 +19883,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_epiteliy_viychastyy_kh1000.jpg",
-    "stain": "Залізний гематоксилін (або H&E)",
+    "stain": "Залізний гематоксилін",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -19954,7 +19954,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_epiteliy_ploskyy_kh1000.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом та гематоксилін",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20308,7 +20308,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_kistkova_tkanyna_plastynchata_kh200.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20379,7 +20379,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_kistkova_tkanyna_plastynchata_kh40.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20450,7 +20450,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_kistkova_tkanyna_plastynchata_osteon_pozdovzhno_zrizanyy_kh200.jpg",
-    "stain": "За Шморлем (тіонін + пікринова кислота)",
+    "stain": "За Шморлем",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20521,7 +20521,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_lystovydni_sosochky_yazyka_kh40.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20592,7 +20592,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_lystovydni_sosochky_yazyka_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -20943,7 +20943,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_korin_tsybli_kh1000_1.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21014,7 +21014,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_korin_tsybli_kh1000_2.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21085,7 +21085,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_korin_tsybli_kh1000_3.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21156,7 +21156,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_korin_tsybli_kh1000_4.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21227,7 +21227,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_reheneratsiya_pechinky_kh1000_1.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21298,7 +21298,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_reheneratsiya_pechinky_kh1000_2.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21369,7 +21369,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_mitoz_reheneratsiya_pechinky_kh1000_3.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21440,7 +21440,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_miyelinove_nervove_volokno_u_peryferiynomu_nervi_kh1000.jpg",
-    "stain": "Імпрегнація чотирьохокисом осмію",
+    "stain": "Чотирьохокис осмію",
     "system": "nervous",
     "system_ua": "Нервова система та органи чуття",
     "synonyms": [
@@ -21511,7 +21511,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_neyron_multypolyarnyy_neyrofilamenty_kh400.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -21724,7 +21724,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_poperechno_posmuhovana_m_yazova_tkanyna_m_yazove_volokno_kh1000.jpg",
-    "stain": "Залізний гематоксилін за Гейденгайном",
+    "stain": "Залізний гематоксилін",
     "system": "muscle",
     "system_ua": "М'язові тканини",
     "synonyms": [
@@ -21795,7 +21795,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_pihmentni_klityny_shkiry_puholovka_kh1000_1.jpg",
-    "stain": "Незабарвлений препарат (натуральний пігмент меланін)",
+    "stain": "Незабарвлений препарат",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21866,7 +21866,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_pihmentni_klityny_shkiry_puholovka_kh1000.jpg",
-    "stain": "Незабарвлений препарат (натуральний пігмент меланін)",
+    "stain": "Незабарвлений препарат",
     "system": "cytology",
     "system_ua": "Цитологія та ембріологія",
     "synonyms": [
@@ -21937,7 +21937,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_retykulyarna_tkanyna_limfatychnoho_vuzla_kh1000.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -22007,7 +22007,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rozvytok_zuba_kh100_1.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -22077,7 +22077,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rozvytok_zuba_kh40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -22147,7 +22147,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh100.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -22218,7 +22218,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_rukhove_nervove_zakinchennya_u_skeletnomu_m_yazi_kh400.jpg",
-    "stain": "Імпрегнація азотнокислим сріблом",
+    "stain": "Імпрегнація сріблом",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23139,7 +23139,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_tiltse_fatter_pachchini_shkira_lyudyny_kh100.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23210,7 +23210,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_tonka_shkira_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23281,7 +23281,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_lyudyny_dilyanka_z_volossyam_kh100.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23352,7 +23352,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_lyudyny_tonka_shkira_kh100.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23423,7 +23423,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_lyudyny_volosyana_tsybulyka_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23494,7 +23494,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_lyudyny_potova_zaloza_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23565,7 +23565,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_lyudyny_salna_zaloza_kh400.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23636,7 +23636,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_paltsya_lyudyny_kh100.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23707,7 +23707,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_paltsya_lyudyny_kh1000_1.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23778,7 +23778,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shkira_paltsya_lyudyny_kh1000.jpg",
-    "stain": "Гематоксилін та еозин (H&E)",
+    "stain": "Гематоксилін та еозин",
     "system": "epithelium",
     "system_ua": "Епітеліальні тканини та покриви",
     "synonyms": [
@@ -23849,7 +23849,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_korenya_zuba_pozdovzhniy_tsement_kh100.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -23920,7 +23920,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_korenya_zuba_poperechnyy_kh40.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -23991,7 +23991,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_shlif_koronky_zuba_emal_dentyn_kh40.jpg",
-    "stain": "Незабарвлений шліф",
+    "stain": "Незабарвлений препарат",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
@@ -24062,7 +24062,7 @@ const SLIDES_DB = [
     "source": "savosko",
     "source_label": "С.І. Савосько",
     "file": "images/s_yasna_kh40.jpg",
-    "stain": "Шліф зуба (або H&E для ембріональних зачатків)",
+    "stain": "Гематоксилін та еозин",
     "system": "digestive",
     "system_ua": "Травна система та зуби",
     "synonyms": [
