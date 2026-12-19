@@ -1,4 +1,4 @@
-const CACHE_NAME = 'histoquiz-v6';
+const CACHE_NAME = 'histoquiz-v7';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -36,20 +36,16 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Only handle GET requests
   if (event.request.method !== 'GET') return;
 
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      return fetch(event.request).then((networkResponse) => {
-        // Cache images dynamically
-        if (
-          networkResponse.status === 200 &&
-          event.request.url.includes('/images/')
-        ) {
+  const url = new URL(event.request.url);
+  const isImage = url.pathname.includes('/images/');
+
+  // Network-first for HTML, JS, and app shell so updates apply immediately
+  if (!isImage) {
+    event.respondWith(
+      fetch(event.request).then((networkResponse) => {
+        if (networkResponse.status === 200) {
           const responseClone = networkResponse.clone();
           caches.open(CACHE_NAME).then((cache) => {
             cache.put(event.request, responseClone);
@@ -57,8 +53,26 @@ self.addEventListener('fetch', (event) => {
         }
         return networkResponse;
       }).catch(() => {
-        // Fallback if offline
-        return caches.match('/index.html');
+        return caches.match(event.request).then((cached) => cached || caches.match('/index.html'));
+      })
+    );
+    return;
+  }
+
+  // Cache-first for slide images (immutable)
+  event.respondWith(
+    caches.match(event.request).then((cachedResponse) => {
+      if (cachedResponse) {
+        return cachedResponse;
+      }
+      return fetch(event.request).then((networkResponse) => {
+        if (networkResponse.status === 200) {
+          const responseClone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => {
+            cache.put(event.request, responseClone);
+          });
+        }
+        return networkResponse;
       });
     })
   );
