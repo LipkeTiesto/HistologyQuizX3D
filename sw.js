@@ -1,4 +1,4 @@
-const CACHE_NAME = 'histoquiz-v4';
+const CACHE_NAME = 'histoquiz-v5';
 const STATIC_ASSETS = [
   '/',
   '/index.html',

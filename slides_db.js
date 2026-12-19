@@ -17046,22 +17046,24 @@ const SLIDES_DB = [
   {
     "id": "g_sukhozhyllya_10",
     "name_ua": "Сухожилок",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Tendo (textus connectivus regularis)",
+    "name_en": "Tendon (dense regular connective tissue)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllya_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "connective",
+    "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилля",
-      "гістологічний препарат",
-      "praeparatum histologicum",
       "histological specimen",
+      "praeparatum histologicum",
+      "tendo",
+      "tendon",
+      "гістологічний препарат",
       "о.м. грабовий",
-      "сухожилля (х10)"
+      "сухожилля",
+      "сухожилля (х10)",
+      "сухожилок"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17107,7 +17109,7 @@ const SLIDES_DB = [
       "Барвники флуоресціюють в ультрафіолеті"
     ],
     "correct_idx": 1,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Сухожилок</b> побудований зі щільної оформленої сполучної тканини: паралельні пучки колагену I типу чергуються з рядами тендиноцитів (крилатих клітин).",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -17117,22 +17119,25 @@ const SLIDES_DB = [
   {
     "id": "g_sukhozhyllyaa_10",
     "name_ua": "Сухожилок",
-    "name_lat": "Praeparatum histologicum",
-    "name_en": "Histological specimen",
+    "name_lat": "Tendo (textus connectivus regularis)",
+    "name_en": "Tendon (dense regular connective tissue)",
     "source": "grabovyi",
     "source_label": "О.М. Грабовий",
     "file": "images/g_sukhozhyllyaa_10.jpg",
     "stain": "Гематоксилін та еозин (H&E)",
-    "system": "epithelium",
-    "system_ua": "Епітеліальні тканини та покриви",
+    "system": "connective",
+    "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилляa",
-      "гістологічний препарат",
-      "praeparatum histologicum",
       "histological specimen",
+      "praeparatum histologicum",
+      "tendo",
+      "tendon",
+      "гістологічний препарат",
       "о.м. грабовий",
-      "сухожилляa (х10)"
+      "сухожилля",
+      "сухожилляa",
+      "сухожилляa (х10)",
+      "сухожилок"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Характерні клітинні структури у полі зору",
@@ -17178,7 +17183,7 @@ const SLIDES_DB = [
       "Гематоксилін забарвлює кислі структури (ДНК ядра) в синій колір, а еозин — лужні білки цитоплазми в рожевий"
     ],
     "correct_idx": 3,
-    "explanation": "<b>Гематоксилін</b> — основний барвник, що зв'язується з кислими фосфатними групами нуклеїнових кислот ядра (базофілія); <b>еозин</b> — кислий барвник, що забарвлює білки цитоплазми (оксифілія).",
+    "explanation": "<b>Сухожилок</b> побудований зі щільної оформленої сполучної тканини: паралельні пучки колагену I типу чергуються з рядами тендиноцитів (крилатих клітин).",
     "distractors_explanations": [
       "Еозин не зв'язується вибірково з ДНК.",
       "Колаген забарвлюється еозином у рожевий колір, але гематоксилін виявляє ядра клітин.",
@@ -22428,12 +22433,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х100)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х100)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22498,12 +22506,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х200)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х200)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
@@ -22568,12 +22579,15 @@ const SLIDES_DB = [
     "system": "connective",
     "system_ua": "Сполучні тканини, хрящі та кістки",
     "synonyms": [
-      "сухожилок",
-      "сухожилок (щільна оформлена сполучна тканина)",
+      "tendo",
       "tendo (textus connectivus regularis)",
+      "tendon",
       "tendon (dense regular connective tissue)",
       "с.і. савосько",
-      "сухожилок (х200)"
+      "сухожилля",
+      "сухожилок",
+      "сухожилок (х200)",
+      "сухожилок (щільна оформлена сполучна тканина)"
     ],
     "pointing_task": {
       "prompt": "Клацніть на: Паралельні пучки колагенових волокон першого порядку",
